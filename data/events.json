@@ -3078,6 +3078,23 @@
   "c": 1
  },
  {
+  "id": "vl-1913257076",
+  "t": "Kerstconcert: Life in the Past Lane",
+  "where": "Oude Singel 2",
+  "url": "https://www.visitleiden.nl/nl/agenda/1913257076/kerstconcert-life-in-the-past-lane",
+  "src": "Visit Leiden",
+  "nl": "Live muziek uit de jaren 80-90",
+  "addr": "Oude Singel 2",
+  "img": "https://assets.plaece.nl/odp-leiden/image/691b60498d8d28e3b992071f076ef0d792ac3f08_01a22218-8a62-766d-bdef-feb18946a580.jpg",
+  "s": "2026-12-18",
+  "e": "2026-12-18",
+  "time": "21:00",
+  "cat": "Music",
+  "catSure": true,
+  "d": "Concert, Oude Singel 2.",
+  "auto": 1
+ },
+ {
   "id": "vl-1864631801",
   "t": "Maarten Heijmans & Xander Vrienten – Wachtend op de dood",
   "where": "Leidse Schouwburg",
@@ -3329,6 +3346,23 @@
   "d": "Concert at Leidse Schouwburg. Tickets from €27.50.",
   "auto": 1,
   "c": 2
+ },
+ {
+  "id": "vl-2233248793",
+  "t": "Ars Literair Café",
+  "where": "Pieterskerkgracht 9a",
+  "url": "https://www.visitleiden.nl/nl/agenda/2233248793/ars-literair-cafe",
+  "src": "Visit Leiden",
+  "nl": "ARS Literair, de literaire tak in oprichting van kunstgenootschap Ars Aemula Naturae, organiseert een nieuwe editie van het ARS Literair Café.",
+  "addr": "Pieterskerkgracht 9a",
+  "img": "https://assets.plaece.nl/odp-leiden/image/99ea89f95932eb902b4ea6612f128224ae21ac53_01a21d03-dd46-772e-8c94-1e3eb8533554.jpg",
+  "s": "2026-12-20",
+  "e": "2026-12-20",
+  "time": "15:00",
+  "cat": "Theatre",
+  "catSure": true,
+  "d": "Talk, Pieterskerkgracht 9a.",
+  "auto": 1
  },
  {
   "id": "vl-3531891112",
