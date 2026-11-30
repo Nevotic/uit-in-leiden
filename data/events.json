@@ -1492,6 +1492,32 @@
   "c": 3
  },
  {
+  "id": "vl-3342875156",
+  "t": "Trakteer jezelf op een gratis Leidse winterfoto",
+  "where": "Hooglandse Kerkgracht",
+  "url": "https://www.visitleiden.nl/nl/agenda/3342875156/trakteer-jezelf-op-een-gratis-leidse-winterfoto",
+  "src": "Visit Leiden",
+  "nl": "Deze kerst trakteert Leiden! Tijdens de Leidse Kerstmarkt kun je gratis op de foto bij onze winterse AI-photobooth. De photobooth staat tijdens beide delen van de Leidse Kerstmarkt op de Hooglandse Kerkgracht.",
+  "addr": "Hooglandse Kerkgracht",
+  "img": "https://assets.plaece.nl/odp-leiden/image/8e1ef2ec-6699-45ba-9c61-4c44376baaab_2649259933.jpg",
+  "s": "2026-12-11",
+  "e": "2026-12-20",
+  "time": "12:00",
+  "dates": [
+   "2026-12-11",
+   "2026-12-12",
+   "2026-12-13",
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-19",
+   "2026-12-20"
+  ],
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event at Hooglandse Kerkgracht. On 7 dates.",
+  "auto": 1
+ },
+ {
   "id": "vl-2090229958",
   "t": "Verteltheater, de engel in het warenhuis",
   "where": "Cultuurhuis Sijthoff",
@@ -3619,6 +3645,25 @@
   "auto": 1
  },
  {
+  "id": "vl-774086433",
+  "t": "Cursus Beeldhouwen en Boetseren",
+  "where": "Vismarkt 3",
+  "url": "https://www.visitleiden.nl/nl/agenda/774086433/cursus-beeldhouwen-en-boetseren-1",
+  "src": "Visit Leiden",
+  "nl": "In de eerste week van januari starten de nieuwe cursussen Beeldhouwen en Boetseren op de dinsdag- en donderdagavond tussen 19.30 uur en 22.00 uur",
+  "addr": "Vismarkt 3",
+  "img": "https://assets.plaece.nl/odp-leiden/image/9391d39200ed6ff48ee2b0edd87010127c0c2c42_01a22c5c-9e2b-7921-a71a-64812ab5509e.jpg",
+  "price": 343.5,
+  "s": "2027-01-04",
+  "e": "2027-01-04",
+  "time": "19:30",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Workshop, Vismarkt 3. Tickets from €343.50.",
+  "auto": 1,
+  "c": 3
+ },
+ {
   "id": "vl-1752756354",
   "t": "Comedy Dubbel Fabian Franciscus en Teun van den Elzen",
   "where": "Grand Café De Burcht",
@@ -5099,6 +5144,21 @@
   "cat": "Culture",
   "catSure": false,
   "d": "Cultural event, Van Hoornekade 115.",
+  "auto": 1
+ },
+ {
+  "id": "vl-2617744728",
+  "t": "Theo Ruigrok draait grillig hout tot schaal, urn of vaas",
+  "where": "Nieuwstraat 17b",
+  "url": "https://www.visitleiden.nl/nl/agenda/2617744728/theo-ruigrok-draait-grillig-hout-tot-schaal-urn-of-vaas",
+  "src": "Visit Leiden",
+  "nl": "Theo Ruigrok is een gepassioneerde meubelmaker uit Schipluiden. Je vindt hem dagelijks in zijn honderd jaar oude werkplaats. Hij is zich steeds meer gaan toeleggen op hout draaien. Ruigrok maakt zowel vrij werk als objecten in opdracht. Zijn uitgangspunt is om zich door het hout te laten leiden.",
+  "addr": "Nieuwstraat 17b",
+  "img": "https://assets.plaece.nl/odp-leiden/image/12fd2a7da0f1c9a8403bad1c5588257ece78ed0b_01a22855-3f05-7b6c-b1ca-5cc24e90ae19.jpg",
+  "e": "2027-01-31",
+  "cat": "Exhibition",
+  "catSure": true,
+  "d": "An exhibition, Nieuwstraat 17b.",
   "auto": 1
  },
  {
@@ -6626,6 +6686,21 @@
   "cat": "Exhibition",
   "catSure": true,
   "d": "An exhibition at Rijksmuseum Boerhaave.",
+  "auto": 1
+ },
+ {
+  "id": "vl-1654948126",
+  "t": "Het tapijt van Vlaardingen",
+  "where": "Rijksmuseum van Oudheden",
+  "url": "https://www.visitleiden.nl/nl/agenda/1654948126/het-tapijt-van-vlaardingen-1",
+  "src": "Visit Leiden",
+  "nl": "Achter de Egyptische tempel in het Rijksmuseum van Oudheden is de kleine tentoonstelling ‘Het tapijt van Vlaardingen’ te zien.",
+  "addr": "Rapenburg 28",
+  "img": "https://assets.plaece.nl/odp-leiden/image/f2edcc7fd4a5499f9916c29b3def78c40e9e790d_01a21d56-84c5-7817-bbad-39b5a7b19a3d.webp",
+  "e": "2027-03-17",
+  "cat": "Exhibition",
+  "catSure": true,
+  "d": "An exhibition at Rijksmuseum van Oudheden.",
   "auto": 1
  },
  {
