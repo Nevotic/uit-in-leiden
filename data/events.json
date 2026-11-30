@@ -685,10 +685,9 @@
   "s": "2026-12-05",
   "e": "2026-12-05",
   "time": "23:00",
-  "cat": "Music",
-  "catSure": true,
-  "genre": "Drum and Bass",
-  "d": "Live music at Nobel. Tickets from €15.95.",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event at Nobel. Tickets from €15.95.",
   "auto": 1,
   "c": 2
  },
@@ -2610,6 +2609,22 @@
   "d": "Concert at Leidse Schouwburg. Tickets from €22.50.",
   "auto": 1,
   "c": 2
+ },
+ {
+  "id": "nb-nazomeren-18-dec-2026",
+  "t": "Nazomeren",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/nazomeren-18-dec-2026",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Hits",
+  "nl": "Waar house en hits samenkomen",
+  "s": "2026-12-18",
+  "e": "2026-12-18",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-10/Copy%20of%20Website%20banner%201600x1200.png.webp?itok=l03gUuIc",
+  "d": "Club night at Nobel.",
+  "auto": 1
  },
  {
   "id": "vl-1853157889",
