@@ -386,6 +386,23 @@
   "auto": 1
  },
  {
+  "id": "vl-1049551435",
+  "t": "Orange the World – In gesprek met schrijver Nancy de Heer",
+  "where": "Trix Terwindtstraat 6",
+  "url": "https://www.visitleiden.nl/nl/agenda/1049551435/orange-the-world-in-gesprek-met-schrijver-nancy-de-heer",
+  "src": "Visit Leiden",
+  "nl": "In het kader van de internationale campagne Orange the World is schrijver Nancy de Heer te gast bij het Huis van de Buurt Stevenshof.",
+  "addr": "Trix Terwindtstraat 6",
+  "img": "https://assets.plaece.nl/odp-leiden/image/caaf2f1db8fb16f9cb19f0219dd247af2d3c19aa_01a23208-b8b5-71ff-b249-cdabecf8f322.jpg",
+  "s": "2026-12-03",
+  "e": "2026-12-03",
+  "time": "14:00",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event, Trix Terwindtstraat 6.",
+  "auto": 1
+ },
+ {
   "id": "vl-3297764120",
   "t": "Pubquiz",
   "where": "Van Goyen Jeneverhuis",
@@ -747,6 +764,25 @@
   "c": 2
  },
  {
+  "id": "vl-1170553405",
+  "t": "Burchtwandeling op zondag 6 december",
+  "where": "Vanaf de Burcht door historische binnenstad.",
+  "url": "https://www.visitleiden.nl/nl/agenda/1170553405/burchtwandeling",
+  "src": "Visit Leiden",
+  "nl": "Op zondag 6 december a.s. nemen de gidsen van Gilde Leiden Stadswandelingen de Burcht als vertrekpunt voor een stadswandeling. Zij lopen over de prachtige Hooglandse Kerkgracht met het voormalige weeshuis, langs de Oude Rijn onder de Visbrug door naar de historische binnenstad rond de Pieterskerk.",
+  "addr": "Vanaf de Burcht door historische binnenstad.",
+  "img": "https://assets.plaece.nl/odp-leiden/image/gilde-burcht-winter-1485281396_748097021.jpg",
+  "price": 6.0,
+  "s": "2026-12-06",
+  "e": "2026-12-06",
+  "time": "14:00",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Guided walk or tour at Vanaf de Burcht door historische binnenstad.. Tickets from €6.",
+  "auto": 1,
+  "c": 1
+ },
+ {
   "id": "vl-1840982797",
   "t": "Club Movement Fest",
   "where": "Nobel",
@@ -801,7 +837,7 @@
  {
   "id": "vl-1711330333",
   "t": "Theatertocht 'Honger en Hutspot'",
-  "where": "Pieterskerkhof 6",
+  "where": "Het Verhaal van Leiden",
   "url": "https://www.visitleiden.nl/nl/agenda/1711330333/theatertocht-honger-en-hutspot-1",
   "src": "Visit Leiden",
   "nl": "3 oktober 1574 is misschien wel de belangrijkste dag uit de geschiedenis van Leiden.",
@@ -818,7 +854,7 @@
   ],
   "cat": "Culture",
   "catSure": false,
-  "d": "Cultural event, Pieterskerkhof 6. On 3 dates. Tickets from €20.99.",
+  "d": "Cultural event at Het Verhaal van Leiden. On 3 dates. Tickets from €20.99.",
   "auto": 1,
   "c": 2
  },
@@ -1584,6 +1620,23 @@
   "cat": "Exhibition",
   "catSure": true,
   "d": "An exhibition, Zoeterwoudsesingel 50.",
+  "auto": 1
+ },
+ {
+  "id": "vl-3730508629",
+  "t": "Canto Ostinato in de Marekerk door Adriaan Hoek",
+  "where": "Marekerk",
+  "url": "https://www.visitleiden.nl/nl/agenda/3730508629/canto-ostinato-in-de-marekerk-door-adriaan-hoek",
+  "src": "Visit Leiden",
+  "nl": "Adriaan Hoek speelt Canto Ostinato van Simeon ten Holt op het historische Garrels-orgel.",
+  "addr": "Lange Mare 48",
+  "img": "https://assets.plaece.nl/odp-leiden/image/bd454fd02fca3416bf7e8f3bb4720c0a0072a953_01a22e11-be35-7e57-9785-26b343e664e2.jpg",
+  "s": "2026-12-12",
+  "e": "2026-12-12",
+  "time": "16:00",
+  "cat": "Music",
+  "catSure": true,
+  "d": "Live music at Marekerk.",
   "auto": 1
  },
  {
@@ -2633,7 +2686,7 @@
  {
   "id": "vl-1454885038",
   "t": "Theatertocht 'Wat het daglicht niet kan verdragen'",
-  "where": "Pieterskerkhof 6",
+  "where": "Het Verhaal van Leiden",
   "url": "https://www.visitleiden.nl/nl/agenda/1454885038/theatertocht-wat-het-daglicht-niet-kan-verdragen",
   "src": "Visit Leiden",
   "nl": "In de geschiedenisboekjes kan je veel leren over de geschiedenis van Leiden. Maar sommige verhalen kom je er nooit tegen.",
@@ -2650,7 +2703,7 @@
   ],
   "cat": "Culture",
   "catSure": false,
-  "d": "Cultural event, Pieterskerkhof 6. On 3 dates. Tickets from €20.99.",
+  "d": "Cultural event at Het Verhaal van Leiden. On 3 dates. Tickets from €20.99.",
   "auto": 1,
   "c": 2
  },
@@ -4452,6 +4505,22 @@
   "c": 2
  },
  {
+  "id": "nb-nobel-sessions-20-jan-2027",
+  "t": "Nobel Sessions",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/nobel-sessions-20-jan-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Funk",
+  "nl": "Maandelijkse jamsessie met jazz, funk, spoken word en nog veel meer!",
+  "s": "2027-01-20",
+  "e": "2027-01-20",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-11/Sesssions%202027.jpg.webp?itok=pnqp4qZ6",
+  "d": "Funk night at Nobel.",
+  "auto": 1
+ },
+ {
   "id": "vl-4076498100",
   "t": "Smaakmakers",
   "where": "Theater Ins Blau",
@@ -5181,6 +5250,25 @@
   "c": 1
  },
  {
+  "id": "ls-47968",
+  "t": "VU-Orkest speelt Prokofjev 5",
+  "where": "Stadsgehoorzaal",
+  "url": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/vu-orkest-vu-orkest-speelt-prokofjev-5/",
+  "src": "Schouwburg & Stadsgehoorzaal",
+  "cat": "Theatre",
+  "catSure": false,
+  "genre": "Gastprogramma",
+  "nl": "Onder leiding van Arjan Tien laat het VU-Orkest je kennis maken met de Russische componisten Prokofjev en Rachmaninoff. Maak kennis met de donkere maar ook frisse klanken van deze componisten.",
+  "s": "2027-02-01",
+  "e": "2027-02-01",
+  "time": "20:15",
+  "price": 25.0,
+  "img": "https://leidseschouwburg-stadsgehoorzaal.nl/assets/uploads/2026/12/VU-Orkest-agenda-Foto-768x768.png",
+  "d": "Guest performance at Stadsgehoorzaal. Tickets from €25.",
+  "auto": 1,
+  "c": 2
+ },
+ {
   "id": "vl-356398501",
   "t": "Thijs Launspach – Minder Telefoon, Meer Leven.",
   "where": "Leidse Schouwburg",
@@ -5521,6 +5609,25 @@
   "c": 2
  },
  {
+  "id": "vl-2922512346",
+  "t": "Comedy Dubbel Kor Hoebe en Steff Balm",
+  "where": "Grand Café De Burcht",
+  "url": "https://www.visitleiden.nl/nl/agenda/2922512346/comedy-dubbel-kor-hoebe-en-steff-balm",
+  "src": "Visit Leiden",
+  "nl": "In Comedy Club de Burcht: Twee comedians, twee nieuwe voorstellingen, één avond. Steff Balm en Kor Hoebe werken aan hun nieuwe theatervoorstellingen en komen hun nieuwste materiaal testen bij Comedy Club de Burcht.",
+  "addr": "Burgsteeg 14",
+  "img": "https://assets.plaece.nl/odp-leiden/image/5cf7aaae8f54f8c83aef227e7d35f06eeba27f64_01a230e1-0cce-77ef-b732-1d03896c4021.png",
+  "price": 17.0,
+  "s": "2027-02-07",
+  "e": "2027-02-07",
+  "time": "20:15",
+  "cat": "Comedy",
+  "catSure": true,
+  "d": "Comedy at Grand Café De Burcht. Tickets from €17.",
+  "auto": 1,
+  "c": 2
+ },
+ {
   "id": "vl-12863129",
   "t": "Open Mic - Comedy Sunday Afternoon",
   "where": "Grand Café De Burcht",
@@ -5809,6 +5916,22 @@
   "c": 1
  },
  {
+  "id": "nb-80s-verantwoord-13-feb-2027",
+  "t": "80's Verantwoord",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/80s-verantwoord-13-feb-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Hits",
+  "nl": "De grootste credible hits en vergeten parels uit de jaren 80",
+  "s": "2027-02-13",
+  "e": "2027-02-13",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-05/80%27s%20Verantwoord%204-3%20foto.png.webp?itok=XgpQ3ewV",
+  "d": "Club night at Nobel.",
+  "auto": 1
+ },
+ {
   "id": "vl-1773503319",
   "t": "Comedy Night International",
   "where": "Grand Café De Burcht",
@@ -5997,6 +6120,22 @@
   "d": "Classical concert at Stadsgehoorzaal Leiden. Tickets from €30.",
   "auto": 1,
   "c": 2
+ },
+ {
+  "id": "nb-nobel-sessions-17-feb-2027",
+  "t": "Nobel Sessions",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/nobel-sessions-17-feb-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Funk",
+  "nl": "Maandelijkse jamsessie met jazz, funk, spoken word en nog veel meer!",
+  "s": "2027-02-17",
+  "e": "2027-02-17",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-11/Sesssions%202027.jpg.webp?itok=pnqp4qZ6",
+  "d": "Funk night at Nobel.",
+  "auto": 1
  },
  {
   "id": "vl-3966443969",
