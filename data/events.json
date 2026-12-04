@@ -3371,6 +3371,24 @@
   "c": 2
  },
  {
+  "id": "vl-4219025765",
+  "t": "CORPUS Kids Academy - De Bloedspeurders",
+  "where": "Willem Einthovenstraat",
+  "town": "Oegstgeest",
+  "url": "https://www.visitleiden.nl/nl/agenda/4219025765/corpus-kids-academy-de-bloedspeurders",
+  "src": "Visit Leiden",
+  "nl": "Bloed stroomt door je hele lichaam. Maar wat zit er eigenlijk in?",
+  "addr": "Willem Einthovenstraat",
+  "img": "https://assets.plaece.nl/odp-leiden/image/972c08438b9465a0e7010b8b2097ef7cfa533e49_01a23b7c-93c0-76b5-a607-420fb2e30e66.jpg",
+  "s": "2027-01-02",
+  "e": "2027-01-02",
+  "time": "13:00",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event at Willem Einthovenstraat, Oegstgeest.",
+  "auto": 1
+ },
+ {
   "id": "vl-3103520020",
   "t": "Workshop tarot voor beginners",
   "where": "Haven 4",
@@ -4666,6 +4684,21 @@
   "c": 2
  },
  {
+  "id": "vl-464310395",
+  "t": "Game Night | Ancient Egypt",
+  "where": "Rijksmuseum van Oudheden",
+  "url": "https://www.visitleiden.nl/nl/agenda/464310395/game-night-ancient-egypt",
+  "src": "Visit Leiden",
+  "nl": "Duik deze avond in de wereld van videogames, bordspellen en verbeeldingen van het oude Egypte.",
+  "addr": "Rapenburg 28",
+  "img": "https://assets.plaece.nl/odp-leiden/image/0fa34b3fbbe5e14f3d87d42a3ec96ee71ea64c8b_01a2403d-52d9-7a36-9fc8-491ceb4a088e.jpg",
+  "e": "2027-01-28",
+  "cat": "Exhibition",
+  "catSure": true,
+  "d": "An exhibition at Rijksmuseum van Oudheden.",
+  "auto": 1
+ },
+ {
   "id": "vl-2453770567",
   "t": "Martijn Koning – Overprikkeld",
   "where": "Leidse Schouwburg",
@@ -5885,6 +5918,25 @@
   "d": "Comedy at Leiden. Tickets from €17.",
   "auto": 1,
   "c": 2
+ },
+ {
+  "id": "ls-48141",
+  "t": "Toonkunstkoor Leiden en Utrechtse Muziekacademie: Romantisch concert",
+  "where": "Stadsgehoorzaal",
+  "url": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/toonkunstkoor-leiden-en-utrechtse-muziekacademie-romantisch-concert/",
+  "src": "Schouwburg & Stadsgehoorzaal",
+  "cat": "Theatre",
+  "catSure": false,
+  "genre": "Gastprogramma",
+  "nl": "Toonkunstkoor Leiden en Utrechtse Muziekacademie nemen je mee op een romantische reis langs Schumann, Brahms en Bruckner.",
+  "s": "2027-02-14",
+  "e": "2027-02-14",
+  "time": "15:00",
+  "price": 14.5,
+  "img": "https://leidseschouwburg-stadsgehoorzaal.nl/assets/uploads/2026/12/TKKL_vierkant-768x768.jpg",
+  "d": "Guest performance at Stadsgehoorzaal. Tickets from €14.50.",
+  "auto": 1,
+  "c": 1
  },
  {
   "id": "vl-2668219434",
