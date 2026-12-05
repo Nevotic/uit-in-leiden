@@ -2208,6 +2208,23 @@
   "auto": 1
  },
  {
+  "id": "vl-2070632862",
+  "t": "Kerstmarkt op Njord",
+  "where": "Morsweg 182-184",
+  "url": "https://www.visitleiden.nl/nl/agenda/2070632862/kerstmarkt-op-njord",
+  "src": "Visit Leiden",
+  "nl": "Kom de feestdagen inluiden met onze jaarlijkse kerstmarkt! Leidse bewoners en studenten: iedereen is welkom om samen te komen, bij te kletsen en te genieten van de kerstsfeer.",
+  "addr": "Morsweg 182-184",
+  "img": "https://assets.plaece.nl/odp-leiden/image/24e992f6420f7795b25e10f54fb498987b37a0c0_01a2418f-5051-7f78-841c-db0601749f79.png",
+  "s": "2026-12-18",
+  "e": "2026-12-18",
+  "time": "15:30",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Market, Morsweg 182-184.",
+  "auto": 1
+ },
+ {
   "id": "vl-1864631801",
   "t": "Maarten Heijmans & Xander Vrienten – Wachtend op de dood",
   "where": "Leidse Schouwburg",
@@ -3884,6 +3901,25 @@
   "catSure": true,
   "d": "An exhibition, Hooglandse Kerkgracht 58.",
   "auto": 1
+ },
+ {
+  "id": "vl-1346767453",
+  "t": "Improvisatievoorstelling De Aanstaanden",
+  "where": "Oude Vest 33e",
+  "url": "https://www.visitleiden.nl/nl/agenda/1346767453/improvisatievoorstelling-de-aanstaanden",
+  "src": "Visit Leiden",
+  "nl": "Een bruid en een bruidegom. Twee families. Twee verhalen.",
+  "addr": "Oude Vest 33e",
+  "img": "https://assets.plaece.nl/odp-leiden/image/05c71c225613e5b30a58161e59d8ebcaee703bfd_01a24656-46c6-7355-b77d-2c773fa7663b.jpg",
+  "price": 12.5,
+  "s": "2027-01-16",
+  "e": "2027-01-16",
+  "time": "20:15",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event, Oude Vest 33e. Tickets from €12.50.",
+  "auto": 1,
+  "c": 1
  },
  {
   "id": "vl-3372627467",
