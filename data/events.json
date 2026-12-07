@@ -568,23 +568,6 @@
   "c": 2
  },
  {
-  "id": "vl-3778313629",
-  "t": "Caat Peutercafé – Een warm winteravontuur met Pim & Pom",
-  "where": "Café Caat",
-  "url": "https://www.visitleiden.nl/nl/agenda/3778313629/caat-peutercafe-een-warm-winteravontuur-met-pim-pom",
-  "src": "Visit Leiden",
-  "nl": "Pim & Pom ontdekken dat de winter is begonnen en alles er anders uitziet. De sneeuw kraakt, de wind zingt en de kou prikkelt hun snorharen.",
-  "addr": "Catharinahof",
-  "img": "https://assets.plaece.nl/odp-leiden/image/64ac786fc36f8787276975d491b285a7403544bf_01a24dee-a618-742b-b46d-2a4477e370f0.jpg",
-  "s": "2026-12-11",
-  "e": "2026-12-11",
-  "time": "10:00",
-  "cat": "Theatre",
-  "catSure": true,
-  "d": "Talk at Café Caat.",
-  "auto": 1
- },
- {
   "id": "vl-378261673",
   "t": "Cleopatra",
   "where": "Oude Vest 33e",
@@ -1290,6 +1273,23 @@
   "c": 2
  },
  {
+  "id": "vl-1587380847",
+  "t": "Arm en rijk wandeling door Gilde Leiden Stadswandelingen",
+  "where": "De Burcht",
+  "url": "https://www.visitleiden.nl/nl/agenda/1587380847/arm-en-rijk-wandeling-door-gilde-leiden-stadswandelingen",
+  "src": "Visit Leiden",
+  "nl": "Nog geen 60 jaar geleden leek de Pancras wijk ten dode opgeschreven en dreigde geheel gesloopt te worden. Op bijna miraculeuze wijze is zij echter weer tot nieuw leven gebracht.",
+  "addr": "Burgsteeg",
+  "img": "https://assets.plaece.nl/odp-leiden/image/tieleman-en-dros-logo_774627022.jpg",
+  "s": "2026-12-13",
+  "e": "2026-12-13",
+  "time": "14:00",
+  "cat": "Outdoors",
+  "catSure": true,
+  "d": "Guided walk or tour at De Burcht.",
+  "auto": 1
+ },
+ {
   "id": "vl-206989584",
   "t": "Kerstconcert HARTEBRUGKOOR",
   "where": "Hartebrugkerk",
@@ -1506,13 +1506,13 @@
   "src": "Visit Leiden",
   "nl": "Een sfeervolle wandeling langs unieke winkeltjes en door kleine straatjes in een historische stad vol lichtjes.",
   "img": "https://assets.plaece.nl/odp-leiden/image/4319de3d0d90e0f342896d34429861e3517c4daa_019ab58d-ae94-7a55-bd06-dbf73bf85c14.png",
-  "price": 5.0,
+  "price": 7.5,
   "s": "2026-12-13",
   "e": "2026-12-13",
-  "time": "12:00",
+  "time": "14:00",
   "cat": "Outdoors",
   "catSure": true,
-  "d": "Guided walk or tour at Leiden. Tickets from €5.",
+  "d": "Guided walk or tour at Leiden. Tickets from €7.50.",
   "auto": 1,
   "c": 1
  },
@@ -3025,24 +3025,6 @@
   "c": 2
  },
  {
-  "id": "vl-4219025765",
-  "t": "CORPUS Kids Academy - De Bloedspeurders",
-  "where": "Willem Einthovenstraat",
-  "town": "Oegstgeest",
-  "url": "https://www.visitleiden.nl/nl/agenda/4219025765/corpus-kids-academy-de-bloedspeurders",
-  "src": "Visit Leiden",
-  "nl": "Bloed stroomt door je hele lichaam. Maar wat zit er eigenlijk in?",
-  "addr": "Willem Einthovenstraat",
-  "img": "https://assets.plaece.nl/odp-leiden/image/972c08438b9465a0e7010b8b2097ef7cfa533e49_01a23b7c-93c0-76b5-a607-420fb2e30e66.jpg",
-  "s": "2027-01-02",
-  "e": "2027-01-02",
-  "time": "13:00",
-  "cat": "Culture",
-  "catSure": false,
-  "d": "Cultural event at Willem Einthovenstraat, Oegstgeest.",
-  "auto": 1
- },
- {
   "id": "vl-3103520020",
   "t": "Workshop tarot voor beginners",
   "where": "Haven 4",
@@ -3127,25 +3109,6 @@
   "catSure": true,
   "d": "An exhibition at Wereldmuseum Leiden.",
   "auto": 1
- },
- {
-  "id": "vl-774086433",
-  "t": "Cursus Beeldhouwen en Boetseren",
-  "where": "Vismarkt 3",
-  "url": "https://www.visitleiden.nl/nl/agenda/774086433/cursus-beeldhouwen-en-boetseren-1",
-  "src": "Visit Leiden",
-  "nl": "In de eerste week van januari starten de nieuwe cursussen Beeldhouwen en Boetseren op de dinsdag- en donderdagavond tussen 19.30 uur en 22.00 uur",
-  "addr": "Vismarkt 3",
-  "img": "https://assets.plaece.nl/odp-leiden/image/9391d39200ed6ff48ee2b0edd87010127c0c2c42_01a22c5c-9e2b-7921-a71a-64812ab5509e.jpg",
-  "price": 343.5,
-  "s": "2027-01-04",
-  "e": "2027-01-04",
-  "time": "19:30",
-  "cat": "Culture",
-  "catSure": false,
-  "d": "Workshop, Vismarkt 3. Tickets from €343.50.",
-  "auto": 1,
-  "c": 3
  },
  {
   "id": "vl-1752756354",
@@ -5039,6 +5002,22 @@
   "auto": 1
  },
  {
+  "id": "nb-welcome-guilty-pleasure-dome-05-feb-2027",
+  "t": "Welcome To The Guilty Pleasure dome",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/welcome-guilty-pleasure-dome-05-feb-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "",
+  "nl": "Hét feest om ongegeneerd uit je dak te gaan!",
+  "s": "2027-02-05",
+  "e": "2027-02-05",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/20270205%20NOBEL%20WTTGPD%201600%20x%201200px.jpg.webp?itok=m6bpjQXz",
+  "d": "Live music at Nobel.",
+  "auto": 1
+ },
+ {
   "id": "vl-1826786561",
   "t": "David Linszen – Striptease Van De Dood (reprise)",
   "where": "Leidse Schouwburg",
@@ -6058,23 +6037,6 @@
   "d": "Pop gig at Nobel. Tickets from €22.90.",
   "auto": 1,
   "c": 2
- },
- {
-  "id": "vl-2519944459",
-  "t": "Caat Peutercafé – Glijbaan",
-  "where": "Café Caat",
-  "url": "https://www.visitleiden.nl/nl/agenda/2519944459/caat-peutercafe-glijbaan",
-  "src": "Visit Leiden",
-  "nl": "Opzwepende muziek, dans, live zang en een grote glijbaan op het podium. Twee performers spelen erop los. Speel je mee?",
-  "addr": "Catharinahof",
-  "img": "https://assets.plaece.nl/odp-leiden/image/a3f63a19493be14ad498e8323035e4f6c4c540ad_01a24def-9417-7af8-8608-4e9ddec178c4.jpg",
-  "s": "2027-02-26",
-  "e": "2027-02-26",
-  "time": "10:00",
-  "cat": "Theatre",
-  "catSure": true,
-  "d": "Talk at Café Caat.",
-  "auto": 1
  },
  {
   "id": "vl-1706260743",
