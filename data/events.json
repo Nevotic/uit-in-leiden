@@ -536,6 +536,23 @@
   "c": 1
  },
  {
+  "id": "vl-147269097",
+  "t": "Comedy Night:Jokes on us",
+  "where": "Omegaplantsoen 4",
+  "url": "https://www.visitleiden.nl/nl/agenda/147269097/comedy-night-jokes-on-us-4",
+  "src": "Visit Leiden",
+  "nl": "Get ready for a hilarious night of stand-up comedy at Vet Gezond in Leiden! Bring your friends, grab a drink, and get ready to laugh!",
+  "addr": "Omegaplantsoen 4",
+  "img": "https://assets.plaece.nl/odp-leiden/image/aba0f44d16d150615528c93b2d228d16c5877e51_01a25564-fa0f-7eca-a5af-4f2ecbf8e2b2.png",
+  "s": "2026-12-11",
+  "e": "2026-12-11",
+  "time": "19:30",
+  "cat": "Comedy",
+  "catSure": true,
+  "d": "Comedy, Omegaplantsoen 4.",
+  "auto": 1
+ },
+ {
   "id": "vl-3852415356",
   "t": "Culinair in sijthoff",
   "where": "Cultuurhuis Sijthoff",
@@ -952,6 +969,23 @@
   "cat": "Talks",
   "catSure": true,
   "d": "A talk, Hooglandse Kerkgracht 58.",
+  "auto": 1
+ },
+ {
+  "id": "vl-3458375678",
+  "t": "Kerstmarkt Soroptimisclub Leiden Aurora",
+  "where": "Nieuwstraat 7",
+  "url": "https://www.visitleiden.nl/nl/agenda/3458375678/kerstmarkt-soroptimisclub-leiden-aurora",
+  "src": "Visit Leiden",
+  "nl": "Sfeervolle kerstmarkt met onder meer mooie vintage cadeauartikelen, kerstversiering, boeken, sieraden en serviesgoed.",
+  "addr": "Nieuwstraat 7",
+  "img": "https://assets.plaece.nl/odp-leiden/image/6dca58b412939fcc75fb576831ccc667b603ba01_01a24b95-2505-703b-9cfc-93866da164a8.jpg",
+  "s": "2026-12-12",
+  "e": "2026-12-12",
+  "time": "12:00",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Market, Nieuwstraat 7.",
   "auto": 1
  },
  {
@@ -4494,7 +4528,7 @@
   "cat": "Music",
   "catSure": true,
   "genre": "Hardstyle",
-  "nl": "VAMOS gaat OUT OF TOWN. 💥",
+  "nl": "Rawstyle en Uptempo",
   "s": "2027-01-29",
   "e": "2027-01-29",
   "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-10/Artwork_Vamos_29_Januari_2027_Web_Event_1600x800px.png.webp?itok=QRxBNSZ6",
