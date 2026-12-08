@@ -2205,6 +2205,23 @@
   "auto": 1
  },
  {
+  "id": "vl-1869441045",
+  "t": "Adventsconcert Leide Cantorij",
+  "where": "Hooglandse Kerk",
+  "url": "https://www.visitleiden.nl/nl/agenda/1869441045/adventsconcert-leide-cantorij",
+  "src": "Visit Leiden",
+  "nl": "De Leidse Cantorij verzorgt voor de 45ste keer het jaarlijkse Adventsconcert in de Hooglandse Kerk. Onder de titel De komst van het licht klinkt een gevarieerd programma met muziek uit vijf eeuwen, waarin de verwachting van advent en de vreugde van kerst samenkomen.",
+  "addr": "Nieuwstraat 20",
+  "img": "https://assets.plaece.nl/odp-leiden/image/36e037fb7fdb53544844771d1f0111041d2eb7e2_01a2562f-7159-79ee-a547-1a0ea06aafef.jpg",
+  "s": "2026-12-20",
+  "e": "2026-12-20",
+  "time": "20:15",
+  "cat": "Music",
+  "catSure": true,
+  "d": "Concert at Hooglandse Kerk.",
+  "auto": 1
+ },
+ {
   "id": "vl-1901260961",
   "t": "Anna Serierse & Jazz Orchestra of the Concertgebouw – The Second Time Around",
   "where": "Leidse Schouwburg",
@@ -2560,6 +2577,25 @@
   "d": "Live music, Polderpad 8. Tickets from €25.",
   "auto": 1,
   "c": 2
+ },
+ {
+  "id": "ls-48239",
+  "t": "Salsa Friday op Kerstavond: Op kerstavond",
+  "where": "Café Caat (Stadsgehoorzaal)",
+  "url": "https://leidseschouwburg-stadsgehoorzaal.nl/voorstelling/salsa-friday-op-kerstavond-op-kerstavond/",
+  "src": "Schouwburg & Stadsgehoorzaal",
+  "cat": "Theatre",
+  "catSure": false,
+  "genre": "Specials",
+  "nl": "Geniet tijdens deze editie van Salsa Friday op Kerstavond van live salsa, bachata en latinmuziek een fijn tropisch sfeertje.",
+  "s": "2026-12-24",
+  "e": "2026-12-24",
+  "time": "19:00",
+  "price": 10.2,
+  "img": "https://leidseschouwburg-stadsgehoorzaal.nl/assets/uploads/2026/12/Salsa-Friday-Caat-Vrijmibo-Thumbnail-2-768x768.png",
+  "d": "Special performance at Café Caat (Stadsgehoorzaal). Tickets from €10.20.",
+  "auto": 1,
+  "c": 1
  },
  {
   "id": "vl-1117243766",
