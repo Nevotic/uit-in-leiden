@@ -1398,6 +1398,23 @@
   "c": 2
  },
  {
+  "id": "vl-4043963830",
+  "t": "Afscheid vuurwerk",
+  "where": "Steenstraat 1B",
+  "url": "https://www.visitleiden.nl/nl/agenda/4043963830/afscheid-vuurwerk",
+  "src": "Visit Leiden",
+  "nl": "Het is vijf voor twaalf! De vuurwerktraditie gaat verdwijnen en we willen dat niet zomaar voorbij laten gaan. Vuurwerk heeft veel verhalen gecreëerd en die willen we niet verloren laten gaan.",
+  "addr": "Steenstraat 1B",
+  "img": "https://assets.plaece.nl/odp-leiden/image/52afb45f445adeac5487a926be92bfd77955f0b9_01a255f3-db70-758f-a599-c2d59859e049.jpg",
+  "s": "2026-12-16",
+  "e": "2026-12-16",
+  "time": "15:30",
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event, Steenstraat 1B.",
+  "auto": 1
+ },
+ {
   "id": "vl-42707252",
   "t": "Caat Comedy (EN) – Boom Chicago’s Comedy Explosion #2",
   "where": "Café Caat",
@@ -4495,9 +4512,10 @@
   "s": "2027-01-30",
   "e": "2027-01-30",
   "time": "23:30",
-  "cat": "Culture",
-  "catSure": false,
-  "d": "Cultural event at Nobel. Tickets from €10.",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "House",
+  "d": "Live music at Nobel. Tickets from €10.",
   "auto": 1,
   "c": 1
  },
@@ -6105,6 +6123,22 @@
   "auto": 1
  },
  {
+  "id": "nb-het-fomo-huis-27-feb-2027",
+  "t": "Het Fomo Huis",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/het-fomo-huis-27-feb-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Hits",
+  "nl": "Knalfeest vol hits, house en Hollandse bangers",
+  "s": "2027-02-27",
+  "e": "2027-02-27",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/Het%20FOMO%20Huis%204-3.png.webp?itok=MjuzhgX3",
+  "d": "Club night at Nobel.",
+  "auto": 1
+ },
+ {
   "id": "vl-2849423071",
   "t": "Mooi Wark",
   "where": "Nobel",
@@ -6709,6 +6743,23 @@
   "catSure": true,
   "d": "An exhibition at Cultuurhuis Sijthoff.",
   "auto": 1
+ },
+ {
+  "id": "vl-860293952",
+  "t": "Echo's van oud Egypte",
+  "where": "Rijksmuseum van Oudheden",
+  "url": "https://www.visitleiden.nl/nl/agenda/860293952/echo-s-van-oud-egypte",
+  "src": "Visit Leiden",
+  "nl": "Cleopatra op het witte doek, piramides in videogames en een glitterjurk met Toetanchamon: beelden uit het oude Egypte zijn overal. Ze verschijnen in mode, films, muziek, kunst en games. Maar waarom blijven we steeds teruggrijpen op een beschaving van duizenden jaren geleden?",
+  "addr": "Rapenburg 28",
+  "img": "https://assets.plaece.nl/odp-leiden/image/93c257872474f942820099866762bbea3d6c00f0_01a259ed-32e7-76be-b430-270de98924cb.jpg",
+  "price": 14.0,
+  "e": "2027-06-27",
+  "cat": "Exhibition",
+  "catSure": true,
+  "d": "An exhibition at Rijksmuseum van Oudheden. Tickets from €14.",
+  "auto": 1,
+  "c": 1
  },
  {
   "id": "vl-486216826",
