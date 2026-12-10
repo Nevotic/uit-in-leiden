@@ -1018,23 +1018,6 @@
   "auto": 1
  },
  {
-  "id": "vl-788942139",
-  "t": "Leidse Winterlezing: Van zout naar waterstof: de rol van de diepe ondergrond in de energietransitie door:Eddy Kuperus (N.V. Ned Gasunie)",
-  "where": "Rijksmuseum van Oudheden",
-  "url": "https://www.visitleiden.nl/nl/agenda/788942139/leidse-winterlezing-van-zout-naar-waterstof-de-rol-van-de-diepe-ondergrond-in-de-energietransitie-door-eddy-kuperus-n-v-ned-gasunie",
-  "src": "Visit Leiden",
-  "nl": "Van zout naar waterstof: de rol van de diepe ondergrond in de energietransitie, door: Eddy Kuperus (N.V. Nederlandse Gasunie).",
-  "addr": "Rapenburg 28",
-  "img": "https://assets.plaece.nl/odp-leiden/image/b7dee029c32a7668b602a60279865a40022ab761_01a20812-75ec-7e6e-8a11-9340a99d04d0.jpg",
-  "s": "2026-12-13",
-  "e": "2026-12-13",
-  "time": "13:00",
-  "cat": "Talks",
-  "catSure": true,
-  "d": "Talk at Rijksmuseum van Oudheden.",
-  "auto": 1
- },
- {
   "id": "vl-3168564479",
   "t": "Open Mic - Comedy Sunday Afternoon",
   "where": "Grand Café De Burcht",
@@ -1908,6 +1891,25 @@
   "c": 2
  },
  {
+  "id": "vl-3008719803",
+  "t": "Weihnachts-Oratorium Pieterskerk Leiden",
+  "where": "Pieterskerkhof 1a",
+  "url": "https://www.visitleiden.nl/nl/agenda/3008719803/weihnachts-oratorium-pieterskerk-leiden",
+  "src": "Visit Leiden",
+  "nl": "Programma: J.S. Bach – Weihnachts-Oratorium BWV 248 Cantate 1 t/m 6",
+  "addr": "Pieterskerkhof 1a",
+  "img": "https://assets.plaece.nl/odp-leiden/image/c6dd031829414f4e788b60fe30a82a5a1c68af69_01a2601c-fa2e-7f46-aa28-60df3d12fe66.jpg",
+  "price": 56.0,
+  "s": "2026-12-19",
+  "e": "2026-12-19",
+  "time": "19:30",
+  "cat": "Music",
+  "catSure": true,
+  "d": "Live music, Pieterskerkhof 1a. Tickets from €56.",
+  "auto": 1,
+  "c": 3
+ },
+ {
   "id": "vl-3012985675",
   "t": "Workshop, biografisch schrijven (vol)",
   "where": "Cultuurhuis Sijthoff",
@@ -2124,6 +2126,23 @@
   "d": "Cultural event at Het Verhaal van Leiden. On 2 dates. Tickets from €20.99.",
   "auto": 1,
   "c": 2
+ },
+ {
+  "id": "vl-3293731629",
+  "t": "Wintermarkt",
+  "where": "Polderpad 8",
+  "url": "https://www.visitleiden.nl/nl/agenda/3293731629/wintermarkt",
+  "src": "Visit Leiden",
+  "nl": "Tijdens De wintertuin is er een knusse wintermarkt bij De tuin van de smid. Binnen De tuinzaal en De kas staan kraampjes vol lekkers, cadeautjes, kerstspulletjes en meer.",
+  "addr": "Polderpad 8",
+  "img": "https://assets.plaece.nl/odp-leiden/image/523294ef94058187206020cb4e38e9be23fa3935_01a26057-e1c9-7839-ae77-232392876213.jpg",
+  "s": "2026-12-20",
+  "e": "2026-12-20",
+  "time": "11:00",
+  "cat": "Outdoors",
+  "catSure": false,
+  "d": "Market, Polderpad 8.",
+  "auto": 1
  },
  {
   "id": "vl-755760640",
@@ -2672,23 +2691,6 @@
   "auto": 1
  },
  {
-  "id": "vl-1942722115",
-  "t": "Heel Leiden Telt Af! – De Kidsshow (100% Vuurwerkvrij)",
-  "where": "Parkeergarage Lammermarkt",
-  "url": "https://www.visitleiden.nl/nl/agenda/1942722115/heel-leiden-telt-af-de-kidsshow-100-vuurwerkvrij",
-  "src": "Visit Leiden",
-  "nl": "Op donderdag 31 december 2026 luidt Leiden voor het allereerst in de geschiedenis samen het nieuwe jaar in op de Lammermarkt!",
-  "addr": "Lammermarkt",
-  "img": "https://assets.plaece.nl/odp-leiden/image/1678845e4b463da7860d7b2d15235923ab40d481_01a1f2e6-2279-7e82-810e-207f4a1365ce.png",
-  "s": "2026-12-31",
-  "e": "2026-12-31",
-  "time": "17:45",
-  "cat": "Culture",
-  "catSure": false,
-  "d": "Cultural event at Parkeergarage Lammermarkt.",
-  "auto": 1
- },
- {
   "id": "vl-1969502317",
   "t": "Hoe voelt het om buiten te zijn? Grafiek van Lotje Meijknecht",
   "where": "Nieuwstraat 17b",
@@ -3126,6 +3128,23 @@
   "d": "Comedy at Grand Café De Burcht. Tickets from €15.",
   "auto": 1,
   "c": 1
+ },
+ {
+  "id": "vl-3124666277",
+  "t": "Zondagwandeling Bomen in de winter",
+  "where": "Hortus botanicus Leiden",
+  "url": "https://www.visitleiden.nl/nl/agenda/3124666277/zondagwandeling-bomen-in-de-winter",
+  "src": "Visit Leiden",
+  "nl": "Juist in de kale, winterse tuin is er veel moois te zien aan bomen.",
+  "addr": "Rapenburg 73",
+  "img": "https://assets.plaece.nl/odp-leiden/image/10bdda0a84c556da31beae27a363092163240b94_01a25d4f-3106-7d1b-9c20-98b3b4fbe727.jpg",
+  "s": "2027-01-10",
+  "e": "2027-01-10",
+  "time": "11:00",
+  "cat": "Outdoors",
+  "catSure": true,
+  "d": "Guided walk or tour at Hortus botanicus Leiden.",
+  "auto": 1
  },
  {
   "id": "vl-1204805314",
@@ -4734,6 +4753,22 @@
   "auto": 1
  },
  {
+  "id": "nb-metal-heads-05-feb-2027",
+  "t": "Metal Heads",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/metal-heads-05-feb-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Tribute",
+  "nl": "Met tributes aan Slayer, Metallica en Iron Maiden",
+  "s": "2027-02-05",
+  "e": "2027-02-05",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/MH_2027_Nobel_Press_1600x1200.jpg.webp?itok=M7Gweak6",
+  "d": "Tribute show at Nobel.",
+  "auto": 1
+ },
+ {
   "id": "vl-2337972230",
   "t": "Shunske Sato & Shuann Chai – Schubert Vioolsonates II",
   "where": "Stadsgehoorzaal Leiden",
@@ -5358,6 +5393,23 @@
   "d": "Guest performance at Stadsgehoorzaal Leiden. Tickets from €14.50.",
   "auto": 1,
   "c": 1
+ },
+ {
+  "id": "vl-590859807",
+  "t": "Zondagwandeling Hortus in februari",
+  "where": "Hortus botanicus Leiden",
+  "url": "https://www.visitleiden.nl/nl/agenda/590859807/zondagwandeling-hortus-in-februari",
+  "src": "Visit Leiden",
+  "nl": "Het jaar is nog pril maar voor wie goed kijkt én z'n neus gebruikt is er al heel wat kleur en geur te vinden in de Hortus. Ga op zoek naar de eerste bloeiende bollen, de eerste groene puntjes, de schuivende knoppen.",
+  "addr": "Rapenburg 73",
+  "img": "https://assets.plaece.nl/odp-leiden/image/f1132f1932d5eee3c8a5b965283070fcfa5aec9e_01a25d4f-352c-7762-b470-d88fb1d1b659.jpg",
+  "s": "2027-02-14",
+  "e": "2027-02-14",
+  "time": "11:00",
+  "cat": "Outdoors",
+  "catSure": true,
+  "d": "Guided walk or tour at Hortus botanicus Leiden.",
+  "auto": 1
  },
  {
   "id": "vl-2668219434",
@@ -6725,6 +6777,21 @@
   "cat": "Exhibition",
   "catSure": true,
   "d": "An exhibition at Wereldmuseum Leiden.",
+  "auto": 1
+ },
+ {
+  "id": "vl-299635880",
+  "t": "300 jaar Jacquin",
+  "where": "Hortus botanicus Leiden",
+  "url": "https://www.visitleiden.nl/nl/agenda/299635880/300-jaar-jacquin",
+  "src": "Visit Leiden",
+  "nl": "Op de posterzuilen rondom de Clusiustuin zijn botanische tekeningen te zien van planten die door Nikolaus Joseph von Jacquin (1727–1817) zijn beschreven of gepubliceerd.",
+  "addr": "Rapenburg 73",
+  "img": "https://assets.plaece.nl/odp-leiden/image/51afb5de10c2408c25cddbd846a910bb019521a4_01a25d4f-4893-7374-9f28-b34e0c5eace0.jpg",
+  "e": "2027-12-21",
+  "cat": "Exhibition",
+  "catSure": true,
+  "d": "An exhibition at Hortus botanicus Leiden.",
   "auto": 1
  }
 ]
