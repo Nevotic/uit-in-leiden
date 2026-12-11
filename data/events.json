@@ -532,9 +532,9 @@
  },
  {
   "id": "vl-3458375678",
-  "t": "Kerstmarkt Soroptimisclub Leiden Aurora",
+  "t": "Kerstmarkt Soroptimistclub Leiden Aurora",
   "where": "Nieuwstraat 7",
-  "url": "https://www.visitleiden.nl/nl/agenda/3458375678/kerstmarkt-soroptimisclub-leiden-aurora",
+  "url": "https://www.visitleiden.nl/nl/agenda/3458375678/kerstmarkt-soroptimistclub-leiden-aurora",
   "src": "Visit Leiden",
   "nl": "Sfeervolle kerstmarkt met onder meer mooie vintage cadeauartikelen, kerstversiering, boeken, sieraden en serviesgoed.",
   "addr": "Nieuwstraat 7",
@@ -3757,6 +3757,22 @@
   "cat": "Music",
   "catSure": true,
   "d": "Concert at Cultuurhuis Sijthoff.",
+  "auto": 1
+ },
+ {
+  "id": "nb-klup-22-jan-2027",
+  "t": "Klup",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/klup-22-jan-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "Hits",
+  "nl": "Jouw ultieme Klupavond!",
+  "s": "2027-01-22",
+  "e": "2027-01-22",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/Website%20banner%201600x1200%20-%20KLUP.png.webp?itok=hE13IGia",
+  "d": "Club night at Nobel.",
   "auto": 1
  },
  {
