@@ -683,6 +683,35 @@
   "auto": 1
  },
  {
+  "id": "vl-676911310",
+  "t": "Family on ice",
+  "where": "IJshal De Vliet Leiden",
+  "url": "https://www.visitleiden.nl/nl/agenda/676911310/family-on-ice",
+  "src": "Visit Leiden",
+  "nl": "Een winter vol ijspret, kom schaatsen bij IJshal de Vliet!",
+  "addr": "Marie Diebenplaats 104",
+  "img": "https://assets.plaece.nl/odp-leiden/image/family-on-ice_1014025903.jpg",
+  "price": 9.3,
+  "s": "2026-12-19",
+  "e": "2027-01-03",
+  "time": "10:30",
+  "dates": [
+   "2026-12-19",
+   "2026-12-20",
+   "2026-12-23",
+   "2026-12-26",
+   "2026-12-27",
+   "2026-12-30",
+   "2027-01-02",
+   "2027-01-03"
+  ],
+  "cat": "Culture",
+  "catSure": false,
+  "d": "Cultural event at IJshal De Vliet Leiden. On 8 dates. Tickets from €9.30.",
+  "auto": 1,
+  "c": 1
+ },
+ {
   "id": "vl-1038409724",
   "t": "Holidays are Coming - Kerstconcert",
   "where": "Theater Ins Blau",
