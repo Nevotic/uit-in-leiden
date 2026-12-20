@@ -1459,6 +1459,21 @@
   "c": 2
  },
  {
+  "id": "vl-1729711625",
+  "t": "Leiden te kijk",
+  "where": "Kort Galgewater 21",
+  "url": "https://www.visitleiden.nl/nl/agenda/1729711625/leiden-te-kijk",
+  "src": "Visit Leiden",
+  "nl": "Wel zin om van een rondje Leiden te genieten, maar geen zin in guur weer? Kom dan naar de Stadstimmerwerf en geniet van de tentoonstelling ‘Leiden te kijk’.",
+  "addr": "Kort Galgewater 21",
+  "img": "https://assets.plaece.nl/odp-leiden/image/206160ad2c46a3bb4118e8ac6eb989f1cefd0ec2_01a292da-cb02-7dd2-8004-5d47458ca945.jpg",
+  "e": "2027-01-10",
+  "cat": "Exhibition",
+  "catSure": true,
+  "d": "An exhibition, Kort Galgewater 21.",
+  "auto": 1
+ },
+ {
   "id": "vl-3614491475",
   "t": "Loiza Lamers, Thomas Cammaert e.a. – Boeing Boeing",
   "where": "Leidse Schouwburg",
@@ -3179,6 +3194,25 @@
   "catSure": true,
   "d": "Workshop at Cultuurhuis Sijthoff.",
   "auto": 1
+ },
+ {
+  "id": "vl-270433951",
+  "t": "Flirt Mixer Leiden: Meet your match",
+  "where": "Brouwerij Pronck",
+  "url": "https://www.visitleiden.nl/nl/agenda/270433951/flirt-mixer-leiden-meet-your-match",
+  "src": "Visit Leiden",
+  "nl": "Meet your match: een singlesborrel in een bierbrouwerij! Bij Brouwerij Pronck in Leiden, waar ze al hun bieren zelf brouwen, krijg je tijdens de Flirt Mixer drie keer per avond een live match.",
+  "addr": "Langegracht 70D",
+  "img": "https://assets.plaece.nl/odp-leiden/image/192933eebb60e26bf5bb30b2ba7ff512453f7b95_01a2930d-179d-765a-a5f9-9048d4da78f1.jpg",
+  "price": 18.95,
+  "s": "2027-02-03",
+  "e": "2027-02-03",
+  "time": "19:30",
+  "cat": "Music",
+  "catSure": false,
+  "d": "Live music at Brouwerij Pronck. Tickets from €18.95.",
+  "auto": 1,
+  "c": 2
  },
  {
   "id": "vl-2352440351",
@@ -4926,6 +4960,25 @@
   "catSure": true,
   "genre": "Cabaret",
   "d": "Dutch-language cabaret at Leidse Schouwburg. Tickets from €21.50.",
+  "auto": 1,
+  "c": 2
+ },
+ {
+  "id": "vl-1122997752",
+  "t": "Singles Pubquiz in Leiden",
+  "where": "Brouwerij Pronck",
+  "url": "https://www.visitleiden.nl/nl/agenda/1122997752/singles-pubquiz-in-leiden",
+  "src": "Visit Leiden",
+  "nl": "Quizzen met andere singles in een echte brouwerij, met een speciaal biertje erbij!",
+  "addr": "Langegracht 70D",
+  "img": "https://assets.plaece.nl/odp-leiden/image/72fa0c91355a1a190b7c43a1306fe0b79a0e57df_01a2930d-1f6c-7985-bc3b-11e16d37bd3c.jpg",
+  "price": 21.95,
+  "s": "2027-03-03",
+  "e": "2027-03-03",
+  "time": "19:30",
+  "cat": "Comedy",
+  "catSure": false,
+  "d": "Quiz night at Brouwerij Pronck. Tickets from €21.95.",
   "auto": 1,
   "c": 2
  },
