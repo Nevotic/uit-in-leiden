@@ -5482,6 +5482,22 @@
   "c": 2
  },
  {
+  "id": "nb-lekker-dansen-13-mar-2027",
+  "t": "Lekker Dansen",
+  "where": "Nobel",
+  "url": "https://nobel.nl/agenda/lekker-dansen-13-mar-2027",
+  "src": "Nobel",
+  "cat": "Music",
+  "catSure": true,
+  "genre": "House",
+  "nl": "w/ Unregular B2B Lumine",
+  "s": "2027-03-13",
+  "e": "2027-03-13",
+  "img": "https://nobel.nl/sites/default/files/styles/4_3/public/2026-12/WEBSITE%201600%20X%201200%20-%20LEKKER%20DANSEN%20X%20%20NOBEL%20-%20UNREGULAR.png.webp?itok=H3XkjUvG",
+  "d": "Live music at Nobel.",
+  "auto": 1
+ },
+ {
   "id": "vl-2339082596",
   "t": "Maite Hontelé & La Novia",
   "where": "Nobel",
