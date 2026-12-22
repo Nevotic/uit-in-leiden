@@ -4,8 +4,8 @@ name: Update and publish
 
 on:
   # GitHub often starts scheduled runs late (sometimes hours), especially on the hour, and
-  # occasionally skips one. Run at quiet minutes, twice; the second is a backup and commits
-  # nothing if the first already did the work.
+  # occasionally skips one. cron-job.org starts the main run (05:30 in Leiden); these are
+  # backups, and they stop early if the live page already has today's events.
   schedule:
     - cron: "17 3 * * *"   # 03:17 UTC = 04:17 (winter) / 05:17 (summer) in Leiden
     - cron: "47 6 * * *"   # 06:47 UTC backup
@@ -27,28 +27,40 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy1.outputs.page_url || steps.deploy2.outputs.page_url || steps.deploy3.outputs.page_url }}
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
+      # Looks at the live page, not the repository, so a day whose deploy failed is still retried.
+      - name: Is the live page already up to date? (backup runs only)
+        id: live
+        if: github.event_name == 'schedule'
+        run: |
+          page=$(curl -fsSL --max-time 30 "https://nevotic.github.io/uit-in-leiden/?t=$(date +%s)" || true)
+          if grep -qF "const UPDATED = \"$(date -u +%F)\"" <<< "$page"; then
+            echo "Already up to date, nothing to do."
+            echo "fresh=yes" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: actions/checkout@v7
+        if: steps.live.outputs.fresh != 'yes'
 
       - name: Set up Python
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.live.outputs.fresh != 'yes'
         uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       - name: Install the Claude SDK (only if an API key secret is set)
-        if: github.event_name != 'push' && env.ANTHROPIC_API_KEY != ''
+        if: github.event_name != 'push' && steps.live.outputs.fresh != 'yes' && env.ANTHROPIC_API_KEY != ''
         run: pip install anthropic
 
       - name: Refresh events
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.live.outputs.fresh != 'yes'
         run: python update_events.py
 
       - name: Commit refreshed data
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && steps.live.outputs.fresh != 'yes'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -61,11 +73,37 @@ jobs:
 
       # Publish only the page itself, not the scripts and data.
       - name: Prepare site
+        if: steps.live.outputs.fresh != 'yes'
         run: mkdir _site && cp index.html _site/
 
       - uses: actions/configure-pages@v6
+        if: steps.live.outputs.fresh != 'yes'
       - uses: actions/upload-pages-artifact@v5
+        if: steps.live.outputs.fresh != 'yes'
         with:
           path: _site
-      - id: deploy
+
+      # GitHub Pages regularly fails here for a moment ("No artifacts named github-pages",
+      # "Deployment failed, try again later"). Try three times; only the last one fails the run.
+      - name: Deploy
+        id: deploy1
+        if: steps.live.outputs.fresh != 'yes'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait a minute
+        if: steps.deploy1.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (second try)
+        id: deploy2
+        if: steps.deploy1.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait five minutes
+        if: steps.deploy2.outcome == 'failure'
+        run: sleep 300
+      - name: Deploy (last try)
+        id: deploy3
+        if: steps.deploy2.outcome == 'failure'
         uses: actions/deploy-pages@v5
