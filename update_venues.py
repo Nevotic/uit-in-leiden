@@ -41,7 +41,7 @@ def main():
     venues = json.loads(VENUES.read_text(encoding="utf-8")) if VENUES.exists() else {}
     added = shared = 0
     for addr, found in sorted(names.items()):
-        if addr in venues:
+        if addr in venues or not re.search(r"\d", addr):   # a street without a number isn't one place
             continue
         if len(found) == 1:
             venues[addr] = found.pop()

@@ -9,14 +9,15 @@ import json
 import os
 import re
 
-CATS = ["Film", "Music", "Comedy", "Talks", "Theatre", "Culture", "Exhibition", "Outdoors"]
+CATS = ["Film", "Music", "Party", "Comedy", "Theatre", "Talks", "Festival", "Social", "Sport", "Outdoors", "Culture", "Exhibition"]
 MODEL = os.environ.get("UIL_MODEL", "claude-opus-5-5")
 BATCH = 25
 
 NOUN = {
     "Music": "Live music", "Comedy": "Comedy", "Theatre": "Theatre", "Talks": "A talk",
     "Film": "A film screening", "Culture": "Cultural event", "Exhibition": "An exhibition",
-    "Outdoors": "An outdoor outing",
+    "Outdoors": "An outdoor outing", "Party": "A night out dancing", "Festival": "Festival or market",
+    "Social": "Something to join in with", "Sport": "Sport",
 }
 GENRE = {
     "klassieke muziek": "Classical concert", "muziek": "Concert", "cabaret": "Dutch-language cabaret",
@@ -48,7 +49,9 @@ def template(ev: dict) -> str:
     if ev.get("town", "Leiden") != "Leiden" and ev["town"].lower() not in ev["where"].lower():
         line += f", {ev['town']}"
     line += "."
-    if ev.get("dates"):
+    if ev.get("days"):
+        line += " Every week."
+    elif ev.get("dates"):
         line += f" On {len(ev['dates'])} dates."
     elif ev.get("s") and ev["s"] != ev.get("e"):
         line += " Runs over several days."
@@ -100,7 +103,7 @@ def with_claude(events: list) -> dict:
     for i in range(0, len(events), BATCH):
         chunk = events[i:i + BATCH]
         payload = [{"id": e["id"], "title": e["t"], "venue": e["where"], "town": e.get("town", "Leiden"),
-                    "category_guess": e["cat"], "genre": e.get("genre", ""), "dutch_text": (e.get("nl") or "")[:600]}
+                    "category_guess": e["cat"], "genre": e.get("genre", ""), "dutch_text": f"{e.get('nl') or ''} {e.get('story') or ''}".strip()[:600]}
                    for e in chunk]
         try:
             resp = client.beta.messages.create(

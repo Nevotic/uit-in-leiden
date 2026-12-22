@@ -8,7 +8,7 @@ import html
 import re
 from datetime import date
 
-from .common import clean, get, nice_title
+from .common import classify, clean, for_adults, get, nice_title
 
 NAME = "Nobel"
 URL = "https://nobel.nl/agenda"
@@ -28,7 +28,7 @@ def fetch(today: date, horizon: date) -> list:
             continue
         day = date(int(m.group(3)), MONTHS[m.group(2)], int(m.group(1)))
         title = nice_title((re.search(r"<h3>(.*?)</h3>", body, re.S) or [None, ""])[1])
-        if not title or SKIP.search(title) or not (today <= day <= horizon):
+        if not title or SKIP.search(title) or not for_adults(title) or not (today <= day <= horizon):
             continue
         tagline = clean((re.search(r"<p>(.*?)</p>", body, re.S) or [None, ""])[1])
         genre = clean((re.search(r'<span class="genre">(.*?)</span>', body, re.S) or [None, ""])[1])
@@ -40,7 +40,7 @@ def fetch(today: date, horizon: date) -> list:
             "town": "Leiden",
             "url": "https://nobel.nl" + href,
             "src": NAME,
-            "cat": "Music",
+            "cat": classify(title, tagline, genre, "Music"),
             "catSure": True,
             "genre": genre,
             "nl": tagline,

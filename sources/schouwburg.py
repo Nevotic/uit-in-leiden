@@ -5,25 +5,12 @@ Their WordPress site has an open REST API. Each "show" carries its performances
 """
 from datetime import date, datetime
 
-from .common import clean, get_json, nice_title, parse_price, shape_dates
+from .common import GENRES, classify, clean, for_adults, get_json, nice_title, parse_price, shape_dates
 
 NAME = "Schouwburg & Stadsgehoorzaal"
 API = ("https://leidseschouwburg-stadsgehoorzaal.nl/wp-json/wp/v2/show?per_page=100&_embed=wp:featuredmedia"
        "&_fields=id,link,title,excerpt,acf,_links,_embedded&page={}")
 
-GENRES = {
-    "cabaret": "Comedy",
-    "klassieke muziek": "Music",
-    "muziek": "Music",
-    "jazz": "Music",
-    "pop": "Music",
-    "toneel": "Theatre",
-    "muziektheater": "Theatre",
-    "musical en show": "Theatre",
-    "dans": "Theatre",
-    "theatercollege": "Talks",
-    "film": "Film",
-}
 SKIP_GENRES = {"jeugd en familie"}
 SKIP_STATUS = ("geannuleerd", "afgelast", "cancel", "verplaatst")
 
@@ -59,6 +46,8 @@ def fetch(today: date, horizon: date) -> list:
 
         artist, name = clean(acf.get("artist")), clean(acf.get("title"))
         title = nice_title(f"{artist}: {name}" if artist and name and artist.lower() not in name.lower() else (name or artist or clean(show["title"]["rendered"])))
+        if not for_adults(title):
+            continue
         room = clean(acf.get("room")) or "Leidse Schouwburg"
         # "Stadsgehoorzaal - Café Caat" -> "Café Caat (Stadsgehoorzaal)"
         hall, _, sub = room.partition(" - ")
@@ -72,7 +61,7 @@ def fetch(today: date, horizon: date) -> list:
             "town": "Leiden",
             "url": show.get("link"),
             "src": NAME,
-            "cat": GENRES.get(genre.lower(), "Theatre"),
+            "cat": classify(title, clean((show.get("excerpt") or {}).get("rendered")), genre, "Theatre"),
             "catSure": genre.lower() in GENRES,
             "genre": genre,
             "nl": clean((show.get("excerpt") or {}).get("rendered"))[:700],

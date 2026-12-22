@@ -5,7 +5,7 @@ The agenda page embeds one schema.org Event per date as JSON-LD.
 import re
 from datetime import date
 
-from .common import clean, get, guess_category, ld_json, nice_title, parse_price, shape_dates
+from .common import clean, for_adults, get, guess_category, ld_json, nice_title, parse_price, shape_dates
 
 NAME = "Scheltema"
 URL = "https://www.scheltemaleiden.nl/agenda/"
@@ -17,7 +17,7 @@ def fetch(today: date, horizon: date) -> list:
         if block.get("@type") != "Event" or not block.get("startDate"):
             continue
         title = nice_title(block.get("name") or "")
-        if not title:
+        if not title or not for_adults(title):
             continue
         offers = block.get("offers") if isinstance(block.get("offers"), dict) else {}
         url = block.get("url") or offers.get("url") or URL
