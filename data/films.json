@@ -271,38 +271,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Avengers_-Doomsday_ps_1_jpg_sd-high_2026-CTMG-All-Rights-Reserved-2026-MARVEL-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "12:00",
-      "Lido 1",
-      "137239"
-     ],
-     [
-      "16:00",
-      "Lido 1",
-      "137226",
-      "3D"
-     ],
-     [
-      "17:40",
-      "Lido 2",
-      "140446",
-      "3D"
-     ],
-     [
-      "20:00",
-      "Lido 1",
-      "137230"
-     ],
-     [
-      "21:30",
-      "Lido 2",
-      "140444"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -697,16 +665,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Behemoth-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "13:00",
-      "Trianon 2",
-      "140570"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -974,42 +932,6 @@
   "d": "A family game of Trivial Pursuit gets out of hand at the birthday of its elitist matriarch, played by Kristin Scott Thomas."
  },
  {
-  "id": "film-chateau-moordland",
-  "t": "Chateau Moordland",
-  "url": "https://bioscopenleiden.nl/films/chateau-moordland/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Chateau-Moordland_ps_1_jpg_sd-high-scaled-400x600.jpg",
-  "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "21:30",
-      "Lido 3",
-      "140652",
-      "Last chance"
-     ]
-    ]
-   ]
-  ],
-  "dir": "Lucio Messercola",
-  "cast": "Martien Meiland, Erica Meiland, Porgy Franssen, Tineke Schouten",
-  "genre": [
-   "Comedy"
-  ],
-  "lang": [
-   "Dutch"
-  ],
-  "dur": 100,
-  "age": 12,
-  "nl": "Een lijk in de kelder?! In het komische moordmysterie Chateau Moordland proberen de Meilandjes erachter de komen wie van hun nieuwe buren een moordenaar is.",
-  "story": "Wanneer De Meilandjes denken hun droomhuis te hebben gevonden in een luxe villawijk, geven ze een housewarming om hun nieuwe buren te leren kennen. Het bruisende feest krijgt echter een bizarre wending wanneer Martien in de wijnkelder een lijk aantreft. In plaats van de politie te bellen, komen Martien en Erica terecht in een wirwar van leugens en pogingen om van het lijk af te komen. Wanneer ze vervolgens zelf proberen te achterhalen wie de moord gepleegd heeft, blijkt vrijwel iedereen in de buurt verdacht en verandert de plek van hun gedroomde pensioen langzaam in een totale nachtmerrie. Met",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/Chateau-Moordland_st_5_jpg_sd-high-scaled-1080x720.jpg",
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "Comic whodunit with TV family the Meilandjes: their housewarming in a posh neighbourhood ends with a body."
- },
- {
   "id": "film-children-of-blood-and-bone",
   "t": "Children of Blood and Bone",
   "url": "https://bioscopenleiden.nl/films/children-of-blood-and-bone/",
@@ -1040,16 +962,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/10/Club-Kid_ps_1_jpg_sd-high-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "12:45",
-      "Kijkhuis 1",
-      "140521"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -1237,56 +1149,12 @@
   "d": "A couple whose spark has faded gets to know the very open-minded new neighbours. Dutch romantic comedy, shown as the first Ladies' Night of the year."
  },
  {
-  "id": "film-de-waarde-van-het-warenhuis",
-  "t": "De Waarde van het Warenhuis",
-  "url": "https://bioscopenleiden.nl/films/de-waarde-van-het-warenhuis/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/De-waarde-van-het-warenhuis-400x600.png",
-  "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "11:00",
-      "Lido Studio",
-      "140703",
-      "Last chance"
-     ]
-    ]
-   ]
-  ],
-  "dir": "Kleef, Koop & Kok",
-  "genre": [
-   "Documentary"
-  ],
-  "lang": [
-   "Dutch"
-  ],
-  "dur": 50,
-  "nl": "In februari 2016 sloot de Leidse V&D definitief de deuren. Na jaren van leegstand krijgt het iconische gebouw in hartje Leiden nu een nieuwe bestemming.",
-  "story": "Rondlopend door het enorme, vrijwel volledig gestripte winkelgebouw vertellen experts over de opkomst en ondergang van het warenhuis en over de toekomstige inrichting. Oud-medewerkers en winkelend publiek van vroeger halen in het pand bijzondere herinneringen op.Het leegstaande pand roept nog steeds sterke emoties op. Hoe wordt bij de herinrichting rekening gehouden met de historische waarden van het pand? Kortom, wat is de waarde van het warenhuis?",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/waarde-van-het-warenhuis-1080x720.jpg",
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "The rise and fall of the V&D department store on Leiden's main street, told by former staff and customers."
- },
- {
   "id": "film-dikkie-dik-3-dikkie-dik-krijgt-bezoek",
   "t": "Dikkie Dik 3: Dikkie Dik krijgt bezoek",
   "url": "https://bioscopenleiden.nl/films/dikkie-dik-3-dikkie-dik-krijgt-bezoek/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Dikkie-Dik-3_-Dikkie-Dik-krijgt-bezoek_ps_1_jpg_sd-low-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "11:10",
-      "Trianon 2",
-      "140681"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -1476,7 +1344,7 @@
   "nl": "De beroemdste oranje kater van Nederland keert terug met een heel nieuw avontuur: Dikkie Dik Krijgt Bezoek.",
   "story": "Tijdens een stormachtige herfstavond vinden Mamma Eekhoorn en haar Kleine Eekhoorn onderdak bij Dikkie Dik. Als zijn knuffel Beer per ongeluk scheurt, jaagt hij hen boos weg. De volgende dag wil Dikkie Dik het goedmaken en gaat hij met zijn vrienden op zoek naar de eekhoorns. Een ontroerend en grappig verhaal over misverstanden, goedmaken en de kracht van vriendschap.",
   "stars": 4.0,
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/Dikkie-Dik-3_-Dikkie-Dik-krijgt-bezoek_st_6_jpg_sd-low-1080x720.jpg",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/Dikkie-Dik-3_-Dikkie-Dik-krijgt-bezoek_st_1_jpg_sd-low-1080x720.jpg",
   "kids": 1,
   "cat": "Film",
   "where": "Bioscopen Leiden",
@@ -1489,26 +1357,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/08/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "12:50",
-      "Trianon 1",
-      "138003"
-     ],
-     [
-      "16:30",
-      "Trianon 1",
-      "138009"
-     ],
-     [
-      "20:30",
-      "Trianon 1",
-      "138015"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -1776,21 +1624,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Ebenezer_-A-Christmas-Carol_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "15:30",
-      "Lido 4",
-      "140602"
-     ],
-     [
-      "18:30",
-      "Lido 4",
-      "140594"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -2016,17 +1849,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Everybody-Digs-Bill-Evans_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "15:50",
-      "Trianon 3",
-      "140647",
-      "Preview"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -2262,21 +2084,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fatherland_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "13:30",
-      "Trianon 3",
-      "140535"
-     ],
-     [
-      "18:30",
-      "Trianon 3",
-      "140528"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -2480,21 +2287,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fjord_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "14:40",
-      "Kijkhuis 2",
-      "140506"
-     ],
-     [
-      "18:00",
-      "Kijkhuis 2",
-      "140499"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -2715,17 +2507,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Disney-s-Hexed-NL-_ps_1_jpg_sd-high_2026-Disney-Enterprises-Inc-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "11:00",
-      "Lido 2",
-      "140691",
-      "3D"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -2935,7 +2716,7 @@
   ],
   "dur": 131,
   "age": 16,
-  "nl": "Een tweeling ontvouwt een schokkende familiegeschiedenis in het Midden-Oosten na de mysterieuze laatste wensen van hun moeder. Op 28 december is de doorbraakfilm van Denis Villeneuve (Prisoners, Blade Runner 2049, Dune) eenmalig weer te zien op het witte doek!",
+  "nl": "Een tweeling ontvouwt een schokkende familiegeschiedenis in het Midden-Oosten na de mysterieuze laatste wensen van hun moeder. Op 28 en 29 december is de doorbraakfilm van Denis Villeneuve (Prisoners, Blade Runner 2049, Dune) weer te zien op het witte doek!",
   "story": "Nawal, een stervende vrouw uit het Midden-Oosten die in Montreal woont, laat voor haar tweelingkinderen aparte brieven achter die geopend moeten worden na haar overlijden. Jeanne moet haar brief bezorgen bij de vader die de tweeling nooit heeft gekend, en Simon moet zijn brief geven aan de broer van wie ze niet wisten dat hij bestond. De broer en zus reizen afzonderlijk naar het Midden-Oosten, waar ze elk gruweldaden meemaken, een schokkende familiegeschiedenis ontdekken en belangrijke persoonlijke inzichten verwerven.",
   "still": "https://bioscopenleiden.nl/content/uploads/2024/06/Incendies-2010.jpg",
   "special": 1,
@@ -3021,16 +2802,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Juf-Braaksel-en-het-Meesterbrein_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "12:30",
-      "Lido Studio",
-      "140668"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -3545,16 +3316,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/La-La-Land-10th-Anniversary-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "11:40",
-      "Kijkhuis 2",
-      "140698"
-     ]
-    ]
-   ],
-   [
     "2026-12-24",
     [
      [
@@ -3609,7 +3370,7 @@
    "Dutch"
   ],
   "dur": 126,
-  "nl": "Hoe kun je beter het filmjaar 2026 eindigen dan met deze muzikale klassieker? Op 22 en 30 december brengen Ryan Gosling en Emma Stone nog één keer een ode aan alle ”fools who dream”.",
+  "nl": "Hoe kun je beter het filmjaar 2026 eindigen dan met deze muzikale klassieker? Vanaf 22 december brengen Ryan Gosling en Emma Stone nog één keer een ode aan alle ”fools who dream”.",
   "story": "Een geërgerde toeter in de file op de snelweg van Los Angeles… daarmee begint de eerste ontmoeting van de eigenwijze jazzpianist Sebastian (Ryan Gosling) en aspirant-actrice Mia (Emma Stone). Allebei jagen ze een droom na: Sebastian wil de liefde voor de traditionele jazz weer aanwakkeren bij de mensen en Mia hoopt op één auditie waarbij ze eens niet voortijdig afgekapt wordt. Wat met ergernis begon, groeit uit tot een romance waardoor ze eindelijk die sprongen wagen die ze alleen nooit hadden gedurfd. Maar naarmate hun dromen dichterbij komen, ontdekken Mia en Sebastian dat liefde en ambitie ",
   "still": "https://bioscopenleiden.nl/content/uploads/2022/12/MV5BZjhlMjQ3ODUtYzdiYy00YTZjLTk1NjYtMTcwYjc0NTIwYjI3XkEyXkFqcGdeQXVyNDg2MjUxNjM@._V1_.jpg",
   "en": 1,
@@ -3625,16 +3386,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/La-vie-d-une-femme_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "16:00",
-      "Trianon 2",
-      "140563"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -3761,7 +3512,7 @@
   "age": 12,
   "nl": "Een eigentijds, genuanceerd, ontroerend en rijk gelaagd portret van een vrouw van in de vijftig.",
   "story": "Gabrielle, 55, geeft zich met hart en ziel over aan haar werk. Als chirurg en afdelingshoofd in het ziekenhuis is ze voortdurend in de weer, onder druk van de grote verantwoordelijkheid die op haar schouders rust. Er blijft weinig tijd over voor haar privéleven: een liefhebbende echtgenoot en een moeder die afhankelijk is van haar zorg. Toch is dit het leven dat ze wilde, het leven dat ze zelf heeft gekozen. Wanneer een romanschrijver haar op het werk komt observeren voor een boek, begint haar evenwicht te wankelen. Hoever is ze bereid te gaan om los te breken van wat ze heeft opgebouwd? La vi",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/La-vie-d-une-femme_st_1_jpg_sd-high-scaled-1080x720.jpg",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/La-vie-d-une-femme_st_4_jpg_sd-high-scaled-1080x720.jpg",
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Portrait of a 55-year-old surgeon who has given everything to her work, and what that leaves for the rest of her life."
@@ -3799,16 +3550,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Magische-Jungle_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "11:25",
-      "Trianon 3",
-      "140715"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -3868,17 +3609,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Meet-the-Parents_-Focker-In-Law_ps_1_jpg_sd-high_Universal-Studios-and-Paramount-Pictures-Corporation-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "18:40",
-      "Lido 3",
-      "140609",
-      "Last chance"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -3918,16 +3648,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Minotaur_ps_1_jpg_sd-high-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "21:15",
-      "Kijkhuis 1",
-      "140472"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -4053,16 +3773,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Missie-Muizenjacht_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "10:40",
-      "Lido 4",
-      "140704"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -4156,7 +3866,7 @@
     "2027-01-01",
     [
      [
-      "10:30",
+      "10:45",
       "Lido 3",
       "140977"
      ]
@@ -4208,16 +3918,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Mouse_ps_1_jpg_sd-high_Photo-by-Nate-Hurtsellers-and-Luke-Dyra-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "18:30",
-      "Trianon 2",
-      "140552"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -4481,16 +4181,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Racing-Johnny_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "13:00",
-      "Lido 4",
-      "140673"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -4547,16 +4237,6 @@
       "10:15",
       "Lido Studio",
       "141144"
-     ]
-    ]
-   ],
-   [
-    "2027-01-01",
-    [
-     [
-      "10:15",
-      "Lido Studio",
-      "141266"
      ]
     ]
    ],
@@ -4778,17 +4458,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Skeer_ps_1_jpg_sd-high_Copyright-2026-WW-Entertainment-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "13:20",
-      "Lido 3",
-      "140616",
-      "Last chance"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -4894,17 +4563,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "10:40",
-      "Lido 3",
-      "140661",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -5228,21 +4886,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Debut_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "15:50",
-      "Kijkhuis 1",
-      "140486"
-     ],
-     [
-      "18:35",
-      "Kijkhuis 1",
-      "140479"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -5443,71 +5086,12 @@
   "d": "A shy housewife (Julianne Moore) ends up in an amateur musical. Written and directed by Jesse Eisenberg."
  },
  {
-  "id": "film-the-diary-of-a-chambermaid",
-  "t": "The Diary of a Chambermaid",
-  "url": "https://bioscopenleiden.nl/films/the-diary-of-a-chambermaid/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Diary-of-a-Chambermaid_ps_1_jpg_sd-high-scaled-400x600.jpg",
-  "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "21:20",
-      "Trianon 2",
-      "140576",
-      "Last chance"
-     ]
-    ]
-   ]
-  ],
-  "dir": "Radu Jude",
-  "cast": "Ana Dumitrașcu, Marie Rivière, Mélanie Thierry, Vincent Macaigne",
-  "genre": [
-   "Comedy",
-   "Drama"
-  ],
-  "lang": [
-   "French",
-   "Romanian"
-  ],
-  "dur": 94,
-  "age": 12,
-  "nl": "Met The Diary of a Chambermaid geeft de Roemeense regisseur Radu Jude een eigentijdse, eigenzinnige draai aan de beroemde roman van Octave Mirbeau.",
-  "story": "De jonge Roemeense Gianina werkt als huishoudster en kindermeisje bij de welgestelde familie Donnadieu in Bordeaux. Overdag kookt ze, maakt ze schoon en zorgt ze voor Louen, het zoontje van haar werkgevers. ’s Avonds repeteert ze met een amateurtoneelgezelschap de rol van een dienstmeisje in een bewerking van Het dagboek van een kamermeisje van Octave Mirbeau. Terwijl ze zich staande houdt in het huishouden van de zelfverklaarde progressieve en ruimdenkende Donnadieus, groeit Gianina’s eigen dochter op bij haar oma in Roemenië. Het gemis tussen moeder en dochter wordt steeds groter, maar als K",
-  "stars": 4.0,
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Diary-of-a-Chambermaid_st_4_jpg_sd-high-scaled-1080x720.jpg",
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "A Romanian housekeeper works for a wealthy family in Bordeaux by day and rehearses a play at night. Radu Jude's take on the French classic."
- },
- {
   "id": "film-the-hunger-games-sunrise-on-the-reaping",
   "t": "The Hunger Games: Sunrise on the Reaping",
   "url": "https://bioscopenleiden.nl/films/the-hunger-games-sunrise-on-the-reaping/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Hunger-Games_-Sunrise-on-the-Reaping_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "13:50",
-      "Lido 2",
-      "140452"
-     ],
-     [
-      "17:45",
-      "Lido Studio",
-      "140465"
-     ],
-     [
-      "21:30",
-      "Lido Studio",
-      "140459"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -6000,16 +5584,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Victorian-Psycho_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-22",
-    [
-     [
-      "16:00",
-      "Lido 3",
-      "140624"
-     ]
-    ]
-   ],
-   [
     "2026-12-23",
     [
      [
@@ -6045,16 +5619,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Violette_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "21:30",
-      "Kijkhuis 2",
-      "140511"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -6116,12 +5680,14 @@
      [
       "15:45",
       "Kijkhuis 2",
-      "141149"
+      "141149",
+      "Preview"
      ],
      [
       "21:30",
       "Kijkhuis 2",
-      "141148"
+      "141148",
+      "Preview"
      ]
     ]
    ],
@@ -6131,12 +5697,14 @@
      [
       "16:00",
       "Kijkhuis 2",
-      "141152"
+      "141152",
+      "Preview"
      ],
      [
       "21:30",
       "Kijkhuis 2",
-      "141151"
+      "141151",
+      "Preview"
      ]
     ]
    ],
@@ -6146,12 +5714,14 @@
      [
       "15:45",
       "Kijkhuis 2",
-      "141153"
+      "141153",
+      "Preview"
      ],
      [
       "21:30",
       "Kijkhuis 2",
-      "141150"
+      "141150",
+      "Preview"
      ]
     ]
    ]
@@ -6184,21 +5754,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/09/Wild-Horse-Nine_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "14:50",
-      "Lido Studio",
-      "140641"
-     ],
-     [
-      "21:30",
-      "Lido 4",
-      "140634"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
@@ -6541,16 +6096,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/You-Can-See-Everything_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-22",
-    [
-     [
-      "20:50",
-      "Trianon 3",
-      "140627"
-     ]
-    ]
-   ],
    [
     "2026-12-23",
     [
