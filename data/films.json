@@ -45,16 +45,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/A-Talent-For-Murder_ps_1_jpg_sd-high_Larry-Horricks-Copyright-Switzerland-The-Film-Limited-and-Lucky-Red-srl-2026-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-23",
-    [
-     [
-      "13:00",
-      "Trianon 2",
-      "140575"
-     ]
-    ]
-   ],
-   [
     "2026-12-24",
     [
      [
@@ -238,6 +228,153 @@
   "d": "A young literary agent travels to Switzerland to talk Patricia Highsmith (Helen Mirren) into one more Ripley novel. A chamber thriller by Anton Corbijn."
  },
  {
+  "id": "film-angry-birds-3-nl",
+  "t": "Angry Birds 3 (NL)",
+  "url": "https://bioscopenleiden.nl/films/angry-birds-3-nl/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
+  "shows": [
+   [
+    "2026-12-24",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140950",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-25",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140951",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-26",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140952",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-27",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140953",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-28",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140954",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-29",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140955",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-30",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140956",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2026-12-31",
+    [
+     [
+      "11:45",
+      "Lido 4",
+      "140957",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2027-01-01",
+    [
+     [
+      "11:00",
+      "Lido 4",
+      "140958",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2027-01-02",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "140959",
+      "Dutch dubbed"
+     ]
+    ]
+   ],
+   [
+    "2027-01-03",
+    [
+     [
+      "11:15",
+      "Lido 4",
+      "141260",
+      "Dutch dubbed"
+     ]
+    ]
+   ]
+  ],
+  "dir": "John Rice",
+  "genre": [
+   "Animation",
+   "Family",
+   "Action"
+  ],
+  "lang": [
+   "Dutch"
+  ],
+  "dur": 98,
+  "age": 6,
+  "nl": "Deze kerst staat één angry bird voor zijn grootste uitdaging tot nu toe: het vaderschap overleven… terwijl hij de wereld redt!",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_st_7_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-1080x720.jpg",
+  "kids": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
   "id": "film-artificial",
   "t": "Artificial",
   "url": "https://bioscopenleiden.nl/films/artificial/",
@@ -270,39 +407,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Avengers_-Doomsday_ps_1_jpg_sd-high_2026-CTMG-All-Rights-Reserved-2026-MARVEL-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "12:00",
-      "Lido 1",
-      "137245",
-      "3D"
-     ],
-     [
-      "16:00",
-      "Lido 1",
-      "137243"
-     ],
-     [
-      "17:40",
-      "Lido 2",
-      "140439"
-     ],
-     [
-      "20:00",
-      "Lido 1",
-      "137246",
-      "3D"
-     ],
-     [
-      "21:30",
-      "Lido 2",
-      "140442",
-      "3D"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -665,16 +769,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Behemoth-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-23",
-    [
-     [
-      "21:20",
-      "Trianon 2",
-      "140567"
-     ]
-    ]
-   ],
-   [
     "2026-12-24",
     [
      [
@@ -963,16 +1057,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/10/Club-Kid_ps_1_jpg_sd-high-400x600.jpg",
   "shows": [
    [
-    "2026-12-23",
-    [
-     [
-      "21:30",
-      "Kijkhuis 2",
-      "140518"
-     ]
-    ]
-   ],
-   [
     "2026-12-24",
     [
      [
@@ -1155,16 +1239,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Dikkie-Dik-3_-Dikkie-Dik-krijgt-bezoek_ps_1_jpg_sd-low-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "12:30",
-      "Trianon 3",
-      "140682"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -1357,26 +1431,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/08/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "12:50",
-      "Trianon 1",
-      "138016"
-     ],
-     [
-      "16:30",
-      "Trianon 1",
-      "138017"
-     ],
-     [
-      "20:30",
-      "Trianon 1",
-      "138018"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -1624,21 +1678,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Ebenezer_-A-Christmas-Carol_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-23",
-    [
-     [
-      "15:30",
-      "Lido 4",
-      "140603"
-     ],
-     [
-      "18:30",
-      "Lido 4",
-      "140595"
-     ]
-    ]
-   ],
-   [
     "2026-12-24",
     [
      [
@@ -1849,17 +1888,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Everybody-Digs-Bill-Evans_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "21:20",
-      "Trianon 3",
-      "140644",
-      "Preview"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -2084,21 +2112,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fatherland_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-23",
-    [
-     [
-      "16:40",
-      "Trianon 3",
-      "140536"
-     ],
-     [
-      "19:00",
-      "Trianon 3",
-      "140529"
-     ]
-    ]
-   ],
-   [
     "2026-12-24",
     [
      [
@@ -2287,21 +2300,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fjord_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "15:00",
-      "Kijkhuis 1",
-      "140507"
-     ],
-     [
-      "18:00",
-      "Kijkhuis 2",
-      "140500"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -2506,17 +2504,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Disney-s-Hexed-NL-_ps_1_jpg_sd-high_2026-Disney-Enterprises-Inc-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "11:00",
-      "Lido 2",
-      "140692",
-      "3D"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -2802,16 +2789,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Juf-Braaksel-en-het-Meesterbrein_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "13:10",
-      "Lido 4",
-      "140669"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -3301,7 +3278,7 @@
   ],
   "dur": 160,
   "age": 16,
-  "nl": "La Bola Negra is een meeslepend drieluik over onverwachte verbanden tussen generaties, winnaar van de Publieksprijs van het LIFF 2026.",
+  "nl": "La Bola Negra is een meeslepend drieluik over onverwachte verbanden tussen generaties, winnaar van de Publieksprijs van het LIFF 2026. Op 25 en 27 december in voorpremière, ruim drie weken voor de officiële release!",
   "story": "Door de verhalen van drie Spaanse mannen, ieder in hun eigen tijd, ontvouwt zich een filmisch epos over verlangen, verboden liefde en maatschappelijke onderdrukking. De film is de Spaanse Oscarinzending en bevat verrassende rollen van Oscarwinnares Penélope Cruz en Golden Globewinnares Glenn Close. ‘An epic must-see. Magnificently moving’ (Observer). In het Spanje van 1932, 1937 en 2017 volgen we Carlos, Sebastián en Alberto. Terwijl Carlos vanwege zijn homoseksualiteit wordt afgewezen als lid van een elitaire club, vindt soldaat Sebastián tijdens de Spaanse Burgeroorlog de liefde op een plek ",
   "still": "https://bioscopenleiden.nl/content/uploads/2026/11/La-Bola-Negra_st_8_jpg_sd-high-scaled-1080x720.jpg",
   "cat": "Film",
@@ -3386,16 +3363,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/La-vie-d-une-femme_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "18:45",
-      "Trianon 2",
-      "140560"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -3551,16 +3518,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Magische-Jungle_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-23",
-    [
-     [
-      "14:30",
-      "Trianon 3",
-      "140687"
-     ]
-    ]
-   ],
-   [
     "2026-12-25",
     [
      [
@@ -3602,67 +3559,12 @@
   "d": "Nine-year-old Elizabeth goes into the jungle to find her little brother and has to help a mysterious creature. Dutch-spoken animation."
  },
  {
-  "id": "film-meet-the-parents-focker-in-law",
-  "t": "Meet the Parents: Focker-in-Law",
-  "url": "https://bioscopenleiden.nl/films/meet-the-parents-focker-in-law/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Meet-the-Parents_-Focker-In-Law_ps_1_jpg_sd-high_Universal-Studios-and-Paramount-Pictures-Corporation-All-Rights-Reserved-scaled-400x600.jpg",
-  "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "18:40",
-      "Lido 3",
-      "140610",
-      "Last chance"
-     ]
-    ]
-   ]
-  ],
-  "dir": "John Hamburg",
-  "cast": "Robert De Niro, Ben Stiller, Teri Polo, Blythe Danner",
-  "genre": [
-   "Comedy"
-  ],
-  "lang": [
-   "English"
-  ],
-  "subs": [
-   "Dutch"
-  ],
-  "dur": 106,
-  "age": 9,
-  "nl": "Sommige familietradities zullen nooit veranderen.. Na 16 jaar is er weer een nieuwe Fockers-film, waar we met zijn allen heel erg naar uitkijken!",
-  "story": "Wanneer Henry (Skyler Gisondo) aankondigt dat hij met Olivia (Ariana Grande) wil trouwen, raakt Greg (Ben Stiller) in de stress. Hij is ervan overtuigd dat ze een volslagen mismatch zijn en dat ze haar psychologische technieken gebruikt om Henry te manipuleren. Zo bevindt Greg zich ineens aan de andere kant van de strenge keuring. Tot overmaat van ramp kan schoonvader Jack (Robert de Niro) het verrassend goed met Olivia vinden.. In november worden komedielegende en Emmy-winnaar Ben Stiller en tweevoudig Oscar®-winnaar Robert De Niro herenigd in Meet the Parents: Focker-In-Law, een nieuw hoofds",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/Meet-the-Parents_-Focker-In-Law_st_1_jpg_sd-high_Universal-Studios-and-Paramount-Pictures-Corporation-All-Rights-Reserved-scaled-1080x720.jpg",
-  "en": 1,
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "Greg Focker's son wants to marry a woman (Ariana Grande) Greg is sure is wrong for him. Ben Stiller is back after sixteen years."
- },
- {
   "id": "film-minotaur",
   "t": "Minotaur",
   "url": "https://bioscopenleiden.nl/films/minotaur/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Minotaur_ps_1_jpg_sd-high-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "11:45",
-      "Kijkhuis 1",
-      "140494"
-     ],
-     [
-      "21:15",
-      "Kijkhuis 1",
-      "140473"
-     ]
-    ]
-   ],
    [
     "2026-12-25",
     [
@@ -3772,16 +3674,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Missie-Muizenjacht_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "11:00",
-      "Lido 3",
-      "140684"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -3918,16 +3810,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Mouse_ps_1_jpg_sd-high_Photo-by-Nate-Hurtsellers-and-Luke-Dyra-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "15:45",
-      "Trianon 2",
-      "140553"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -4180,16 +4062,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Racing-Johnny_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "10:45",
-      "Lido 4",
-      "140674"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -4451,42 +4323,6 @@
   "d": "Human rights lawyer Jennifer Robinson shows how defamation law is used against women who speak out. A Movies That Matter screening."
  },
  {
-  "id": "film-skeer",
-  "t": "Skeer",
-  "url": "https://bioscopenleiden.nl/films/skeer/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Skeer_ps_1_jpg_sd-high_Copyright-2026-WW-Entertainment-scaled-400x600.jpg",
-  "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "16:10",
-      "Lido 3",
-      "140617",
-      "Last chance"
-     ]
-    ]
-   ]
-  ],
-  "dir": "Najib Amhali",
-  "cast": "Najib Amhali, Imanuelle Grives, Jandino Asporaat, Maisam Benali",
-  "genre": [
-   "Comedy"
-  ],
-  "lang": [
-   "Dutch"
-  ],
-  "dur": 92,
-  "age": 6,
-  "nl": "Skeer is een hilarische en hartverwarmende komedie over de sympathieke Saïd (Najib Amhali), die sinds het overlijden van zijn vrouw twee jaar geleden de eindjes niet aan elkaar geknoopt krijgt.",
-  "story": "Zes dagen per week maakt hij samen met zijn pittige collega Laetitia (Imanuelle Grives) luxe villa’s schoon, maar hoe hard hij ook werkt, het lukt hem niet om financieel het hoofd boven water te houden. Vastbesloten om zijn dochter niets van hun geldzorgen te laten merken, houdt hij de schijn op – zelfs wanneer gas en licht worden afgesloten. Wanneer de schulden zich blijven opstapelen, ziet Saïd nog maar één uitweg: het plegen van een overval. Wat begint als een wanhoopsdaad, groeit uit tot een reeks gebeurtenissen die hij nauwelijks nog kan beheersen. Met de politie op zijn hielen en steeds ",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Skeer_st_7_jpg_sd-high_Copyright-2026-WW-Entertainment-scaled-1080x720.jpg",
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "Saïd (Najib Amhali) cleans luxury villas six days a week and still can't make ends meet. Warm Dutch comedy."
- },
- {
   "id": "film-summer-with-monika",
   "t": "Summer with Monika",
   "url": "https://bioscopenleiden.nl/films/summer-with-monika/",
@@ -4555,191 +4391,6 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Two teenagers run away for a summer on a remote beach. The early Bergman that made him famous abroad."
- },
- {
-  "id": "film-the-angry-birds-movie-3-nl",
-  "t": "The Angry Birds Movie 3 (NL)",
-  "url": "https://bioscopenleiden.nl/films/the-angry-birds-movie-3-nl/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
-  "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "13:30",
-      "Lido 3",
-      "140664",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-24",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140950",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-25",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140951",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-26",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140952",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-27",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140953",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-28",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140954",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-29",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140955",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-30",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140956",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2026-12-31",
-    [
-     [
-      "11:45",
-      "Lido 4",
-      "140957",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2027-01-01",
-    [
-     [
-      "11:00",
-      "Lido 4",
-      "140958",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2027-01-02",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140959",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
-   [
-    "2027-01-03",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "141260",
-      "Dutch dubbed"
-     ]
-    ]
-   ]
-  ],
-  "dir": "John Rice",
-  "genre": [
-   "Animation",
-   "Family",
-   "Action"
-  ],
-  "lang": [
-   "Dutch"
-  ],
-  "dur": 98,
-  "age": 6,
-  "nl": "Deze kerst staat één angry bird voor zijn grootste uitdaging tot nu toe: het vaderschap overleven… terwijl hij de wereld redt!",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_st_7_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-1080x720.jpg",
-  "kids": 1,
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "The angriest bird faces fatherhood, and has to save the world on the side. Dutch-spoken version."
- },
- {
-  "id": "film-the-angry-birds-movie-3-ov",
-  "t": "The Angry Birds Movie 3 (OV)",
-  "url": "https://bioscopenleiden.nl/films/the-angry-birds-movie-3-ov/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
-  "shows": [],
-  "dir": "John Rice",
-  "cast": "Jason Sudeikis, Josh Gad, Rachel Bloom, Danny McBride",
-  "genre": [
-   "Animation",
-   "Family",
-   "Action"
-  ],
-  "lang": [
-   "English"
-  ],
-  "dur": 98,
-  "age": 6,
-  "nl": "Deze kerst staat één angry bird voor zijn grootste uitdaging tot nu toe: het vaderschap overleven… terwijl hij de wereld redt!",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_st_6_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-1080x720.jpg",
-  "from": "2026-12-24",
-  "en": 1,
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "The angriest bird faces fatherhood, and has to save the world on the side. In the original English."
  },
  {
   "id": "film-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
@@ -4885,21 +4536,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Debut_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "15:15",
-      "Kijkhuis 2",
-      "140487"
-     ],
-     [
-      "18:35",
-      "Kijkhuis 1",
-      "140480"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -5092,26 +4728,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Hunger-Games_-Sunrise-on-the-Reaping_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "13:50",
-      "Lido 2",
-      "140453"
-     ],
-     [
-      "17:45",
-      "Lido Studio",
-      "140466"
-     ],
-     [
-      "21:30",
-      "Lido Studio",
-      "140460"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -5414,6 +5030,16 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2022/12/1844-400x600.jpg",
   "shows": [
    [
+    "2026-12-24",
+    [
+     [
+      "18:45",
+      "Kijkhuis 1",
+      "140373"
+     ]
+    ]
+   ],
+   [
     "2026-12-25",
     [
      [
@@ -5577,58 +5203,12 @@
   "d": "A Paris doctor gives up everything for a new life on Tristan da Cunha, the most remote inhabited island in the world."
  },
  {
-  "id": "film-victorian-psycho",
-  "t": "Victorian Psycho",
-  "url": "https://bioscopenleiden.nl/films/victorian-psycho/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Victorian-Psycho_ps_1_jpg_sd-high-scaled-400x600.jpg",
-  "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "21:30",
-      "Lido 3",
-      "140621"
-     ]
-    ]
-   ]
-  ],
-  "dir": "Zachary Wigon",
-  "cast": "Maika Monroe, Jason Isaacs, Thomasin McKenzie, Amy De Bhrún",
-  "genre": [
-   "Horror"
-  ],
-  "lang": [
-   "English"
-  ],
-  "dur": 91,
-  "age": 16,
-  "nl": "Victorian Psycho is gebaseerd op de gelijknamige bestseller geschreven door Virginia Feito.",
-  "story": "In 1858 arriveert de excentrieke jonge gouvernante Winifred Notty (Maika Monroe) bij het afgelegen gotische landhuis Ensor House. Terwijl Winifred zich aanpast aan het nieuwe huishouden, begint het personeel op onverklaarbare wijze te verdwijnen. Feito schreef eveneens mee aan het scenario van de film, die geregisseerd wordt door Zachary Wigon (Sanctuary). Maika Monroe, Jason Isaacs en Thomasin McKenzie spelen de hoofdrollen.",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/11/Victorian-Psycho_st_7_jpg_sd-high-1080x720.jpg",
-  "en": 1,
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "1858: an eccentric governess (Maika Monroe) arrives at a remote mansion, and the staff start to disappear."
- },
- {
   "id": "film-violette",
   "t": "Violette",
   "url": "https://bioscopenleiden.nl/films/violette/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Violette_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "12:00",
-      "Kijkhuis 2",
-      "140515"
-     ]
-    ]
-   ],
    [
     "2026-12-26",
     [
@@ -5740,8 +5320,8 @@
   "dur": 120,
   "age": 18,
   "nl": "Do not dread the darkness. Embrace it.",
-  "story": "Bereid je voor op Robert Eggers’ meest intense en angstaanjagende film tot nu toe. Focus Features presenteert Werwulf, een indringend verhaal over toewijding, verdoemenis en het kwaad in jezelf.",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/08/Werwulf_st_1_jpg_sd-high_2026-Focus-Features-LLC-All-Rights-Reserved-scaled.jpg",
+  "story": "Bereid je voor op Robert Eggers’ meest intense en angstaanjagende film tot nu toe. Focus Features presenteert Werwulf, een indringend verhaal over toewijding, verdoemenis en het kwaad in jezelf. Met o.a. Aaron Taylor-Johnson, Lily-Rose Depp en Willem Dafoe.",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/08/Werwulf_st_2_jpg_sd-low-1080x720.jpg",
   "en": 1,
   "cat": "Film",
   "where": "Bioscopen Leiden",
@@ -5754,21 +5334,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/09/Wild-Horse-Nine_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "14:50",
-      "Lido Studio",
-      "140642"
-     ],
-     [
-      "21:30",
-      "Lido 4",
-      "140635"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
@@ -6096,16 +5661,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/You-Can-See-Everything_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-23",
-    [
-     [
-      "10:45",
-      "Lido Studio",
-      "140696"
-     ]
-    ]
-   ],
    [
     "2026-12-24",
     [
