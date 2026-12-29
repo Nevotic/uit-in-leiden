@@ -45,21 +45,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/A-Talent-For-Murder_ps_1_jpg_sd-high_Larry-Horricks-Copyright-Switzerland-The-Film-Limited-and-Lucky-Red-srl-2026-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "16:00",
-      "Trianon 3",
-      "141029"
-     ],
-     [
-      "18:45",
-      "Trianon 3",
-      "140994"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
@@ -143,6 +128,51 @@
       "141193"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:30",
+      "Trianon 3",
+      "141356"
+     ],
+     [
+      "18:45",
+      "Trianon 3",
+      "141353"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:30",
+      "Trianon 3",
+      "141357"
+     ],
+     [
+      "18:45",
+      "Trianon 3",
+      "141354"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "16:00",
+      "Trianon 3",
+      "141358"
+     ],
+     [
+      "18:45",
+      "Trianon 3",
+      "141355"
+     ]
+    ]
    ]
   ],
   "dir": "Anton Corbijn",
@@ -174,17 +204,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140954",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -250,6 +269,17 @@
       "Dutch dubbed"
      ]
     ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "13:30",
+      "Lido 4",
+      "141455",
+      "Dutch dubbed"
+     ]
+    ]
    ]
   ],
   "dir": "John Rice",
@@ -303,37 +333,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Avengers_-Doomsday_ps_1_jpg_sd-high_2026-CTMG-All-Rights-Reserved-2026-MARVEL-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "12:00",
-      "Lido 1",
-      "140797"
-     ],
-     [
-      "16:00",
-      "Lido 1",
-      "140899"
-     ],
-     [
-      "17:45",
-      "Lido 2",
-      "140843"
-     ],
-     [
-      "20:00",
-      "Lido 1",
-      "140790"
-     ],
-     [
-      "21:30",
-      "Lido 2",
-      "140905",
-      "3D"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -508,6 +507,74 @@
       "3D"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:15",
+      "Lido 1",
+      "141392"
+     ],
+     [
+      "16:00",
+      "Lido 1",
+      "141389",
+      "3D"
+     ],
+     [
+      "17:45",
+      "Lido 2",
+      "141398"
+     ],
+     [
+      "20:00",
+      "Lido 1",
+      "141386"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:15",
+      "Lido 1",
+      "141393"
+     ],
+     [
+      "16:00",
+      "Lido 1",
+      "141390",
+      "3D"
+     ],
+     [
+      "20:00",
+      "Lido 1",
+      "141387"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "12:15",
+      "Lido 1",
+      "141394"
+     ],
+     [
+      "16:00",
+      "Lido 1",
+      "141391",
+      "3D"
+     ],
+     [
+      "20:00",
+      "Lido 1",
+      "141388"
+     ]
+    ]
    ]
   ],
   "dir": "Anthony Russo, Joe Russo",
@@ -540,16 +607,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Behemoth-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "21:30",
-      "Trianon 3",
-      "141056"
-     ]
-    ]
-   ],
-   [
     "2026-12-30",
     [
      [
@@ -576,6 +633,26 @@
       "21:30",
       "Trianon 3",
       "141188"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "21:30",
+      "Trianon 3",
+      "141437"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "21:30",
+      "Trianon 3",
+      "141438"
      ]
     ]
    ]
@@ -641,16 +718,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Camembert-Family-Quiz-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "12:00",
-      "Kijkhuis 1",
-      "141098"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
@@ -714,6 +781,26 @@
       "141220"
      ]
     ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "21:30",
+      "Kijkhuis 2",
+      "141382"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "21:30",
+      "Kijkhuis 2",
+      "141383"
+     ]
+    ]
    ]
   ],
   "dir": "Matthieu Rumani, Nicolas Slomka",
@@ -768,22 +855,13 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/10/Club-Kid_ps_1_jpg_sd-high-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "21:15",
-      "Kijkhuis 2",
-      "141130"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
       "12:30",
       "Kijkhuis 2",
-      "141134"
+      "141134",
+      "De films van 2026"
      ]
     ]
    ],
@@ -793,7 +871,8 @@
      [
       "21:15",
       "Kijkhuis 2",
-      "141131"
+      "141131",
+      "De films van 2026"
      ]
     ]
    ],
@@ -803,7 +882,41 @@
      [
       "09:30",
       "Kijkhuis 1",
-      "141295"
+      "141295",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:30",
+      "Kijkhuis 2",
+      "141384",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:30",
+      "Kijkhuis 2",
+      "141385",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-10",
+    [
+     [
+      "21:00",
+      "Kijkhuis 2",
+      "141303",
+      "De films van 2026"
      ]
     ]
    ]
@@ -911,23 +1024,13 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Dikkie-Dik-3_-Dikkie-Dik-krijgt-bezoek_ps_1_jpg_sd-low-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "12:00",
-      "Trianon 3",
-      "141041"
-     ],
-     [
-      "14:00",
-      "Trianon 3",
-      "141036"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
+     [
+      "10:45",
+      "Trianon 1",
+      "141318"
+     ],
      [
       "12:00",
       "Trianon 3",
@@ -943,6 +1046,11 @@
    [
     "2026-12-30",
     [
+     [
+      "10:45",
+      "Trianon 1",
+      "141319"
+     ],
      [
       "12:00",
       "Trianon 3",
@@ -989,6 +1097,11 @@
     "2027-01-02",
     [
      [
+      "10:45",
+      "Trianon 1",
+      "141328"
+     ],
+     [
       "12:00",
       "Trianon 3",
       "141200"
@@ -1004,6 +1117,11 @@
     "2027-01-03",
     [
      [
+      "10:00",
+      "Trianon 3",
+      "141329"
+     ],
+     [
       "12:00",
       "Trianon 3",
       "141201"
@@ -1012,6 +1130,41 @@
       "14:00",
       "Trianon 3",
       "141197"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:30",
+      "Trianon 2",
+      "141446"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:30",
+      "Trianon 2",
+      "141447"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "12:30",
+      "Trianon 2",
+      "141453"
+     ],
+     [
+      "14:00",
+      "Trianon 3",
+      "141359"
      ]
     ]
    ]
@@ -1042,26 +1195,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/08/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "12:50",
-      "Trianon 1",
-      "140771"
-     ],
-     [
-      "16:30",
-      "Trianon 1",
-      "140765"
-     ],
-     [
-      "20:30",
-      "Trianon 1",
-      "140759"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -1176,6 +1309,66 @@
       "140776"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:30",
+      "Trianon 1",
+      "141337"
+     ],
+     [
+      "15:15",
+      "Trianon 3",
+      "141335"
+     ],
+     [
+      "20:00",
+      "Trianon 1",
+      "141338"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:30",
+      "Trianon 1",
+      "141331"
+     ],
+     [
+      "15:15",
+      "Trianon 3",
+      "141336"
+     ],
+     [
+      "20:00",
+      "Trianon 1",
+      "141339"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "12:30",
+      "Trianon 1",
+      "141330"
+     ],
+     [
+      "16:15",
+      "Trianon 1",
+      "141332"
+     ],
+     [
+      "20:00",
+      "Trianon 1",
+      "141340"
+     ]
+    ]
    ]
   ],
   "dir": "Denis Villeneuve",
@@ -1208,21 +1401,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Ebenezer_-A-Christmas-Carol_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "15:30",
-      "Lido 3",
-      "140839"
-     ],
-     [
-      "18:30",
-      "Lido 3",
-      "140833"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -1307,6 +1485,56 @@
       "140883"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "15:30",
+      "Lido 3",
+      "141411"
+     ],
+     [
+      "18:30",
+      "Lido 3",
+      "141408"
+     ],
+     [
+      "21:30",
+      "Lido 2",
+      "141454"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "15:30",
+      "Lido 3",
+      "141413"
+     ],
+     [
+      "18:30",
+      "Lido 3",
+      "141409"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "13:15",
+      "Lido 2",
+      "141412"
+     ],
+     [
+      "18:30",
+      "Lido 3",
+      "141410"
+     ]
+    ]
    ]
   ],
   "dir": "Ti West",
@@ -1359,17 +1587,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Everybody-Digs-Bill-Evans_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "21:30",
-      "Trianon 2",
-      "141003",
-      "Preview"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -1432,6 +1649,17 @@
       "21:30",
       "Trianon 2",
       "141184",
+      "Preview"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "21:30",
+      "Trianon 2",
+      "141341",
       "Preview"
      ]
     ]
@@ -1539,32 +1767,19 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fatherland_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "14:00",
-      "Trianon 2",
-      "141012"
-     ],
-     [
-      "19:15",
-      "Trianon 2",
-      "140984"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
       "14:10",
       "Trianon 2",
-      "141013"
+      "141013",
+      "De films van 2026"
      ],
      [
       "19:15",
       "Trianon 2",
-      "140985"
+      "140985",
+      "De films van 2026"
      ]
     ]
    ],
@@ -1574,12 +1789,14 @@
      [
       "14:00",
       "Trianon 2",
-      "141014"
+      "141014",
+      "De films van 2026"
      ],
      [
       "19:15",
       "Trianon 2",
-      "140986"
+      "140986",
+      "De films van 2026"
      ]
     ]
    ],
@@ -1589,7 +1806,8 @@
      [
       "13:45",
       "Trianon 2",
-      "141172"
+      "141172",
+      "De films van 2026"
      ]
     ]
    ],
@@ -1599,12 +1817,14 @@
      [
       "14:00",
       "Trianon 2",
-      "141173"
+      "141173",
+      "De films van 2026"
      ],
      [
       "19:15",
       "Trianon 2",
-      "140988"
+      "140988",
+      "De films van 2026"
      ]
     ]
    ],
@@ -1614,12 +1834,14 @@
      [
       "14:10",
       "Trianon 2",
-      "141174"
+      "141174",
+      "De films van 2026"
      ],
      [
       "19:15",
       "Trianon 2",
-      "140989"
+      "140989",
+      "De films van 2026"
      ]
     ]
    ],
@@ -1629,12 +1851,76 @@
      [
       "14:00",
       "Trianon 2",
-      "141175"
+      "141175",
+      "De films van 2026"
      ],
      [
       "19:15",
       "Trianon 2",
-      "141180"
+      "141180",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "14:25",
+      "Trianon 2",
+      "141347",
+      "De films van 2026"
+     ],
+     [
+      "19:15",
+      "Trianon 2",
+      "141344",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "14:25",
+      "Trianon 2",
+      "141348",
+      "De films van 2026"
+     ],
+     [
+      "19:15",
+      "Trianon 2",
+      "141345",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "14:25",
+      "Trianon 2",
+      "141349",
+      "De films van 2026"
+     ],
+     [
+      "19:15",
+      "Trianon 2",
+      "141346",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-10",
+    [
+     [
+      "21:20",
+      "Kijkhuis 1",
+      "141311",
+      "De films van 2026"
      ]
     ]
    ]
@@ -1667,21 +1953,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fjord_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "14:30",
-      "Kijkhuis 1",
-      "141092"
-     ],
-     [
-      "18:00",
-      "Kijkhuis 1",
-      "141113"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -1756,6 +2027,26 @@
       "141224"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:30",
+      "Kijkhuis 1",
+      "141381"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:15",
+      "Kijkhuis 1",
+      "141373"
+     ]
+    ]
    ]
   ],
   "dir": "Christian Mungiu",
@@ -1820,6 +2111,43 @@
   "d": "Trianon's monthly sneak preview: hosts Bas and Bob pick the film, and you find out which when the lights go down."
  },
  {
+  "id": "film-hamnet",
+  "t": "Hamnet",
+  "url": "https://bioscopenleiden.nl/films/hamnet/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2025/10/Hamnet_ps_1_jpg_sd-high_2025-Focus-Features-LLC-All-Rights-Reserved-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-10",
+    [
+     [
+      "15:45",
+      "Kijkhuis 2",
+      "141305",
+      "De films van 2026"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Chloé Zhao",
+  "cast": "Jessie Buckley, Paul Mescal, Emily Watson, Joe Alwyn",
+  "genre": [
+   "Drama"
+  ],
+  "lang": [
+   "English"
+  ],
+  "dur": 126,
+  "age": 12,
+  "nl": "Paul Mescal als Shakespeare in een van de meest geanticipeerde films van 2026: HAMNET (Chloé Zhao, Nomadland). Winnaar Golden Globe voor Beste Film en Beste Actrice. Genomineerd voor acht Oscars, waaronder Beste Film en Beste Actrice (Jessie Buckley).",
+  "story": "Hamnet vertelt het krachtige liefdesverhaal dat de inspiratie vormde voor Shakespeare’s tijdloze meesterwerk, Hamlet. Naar de desastreus mooie roman van Maggie O’Farrell uit 2020, waarin zij zich voorstelt hoe een van Shakespeare’s meest tijdloze werken ontstond, onder andere geïnspireerd op de tragische dood van zijn zoontje. Van Academy Award®-winnaar en schrijver/regisseur Chloé Zhao (Nomadland, The Eternals). Met o.a. Jessie Buckley (Wicked Little Letters, The Lost Daughter) en Paul Mescal (Gladiator II, Aftersun).",
+  "still": "https://bioscopenleiden.nl/content/uploads/2025/10/Hamnet_st_2_jpg_sd-high_2025-Focus-Features-LLC-All-Rights-Reserved-e1769186217990.jpg",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
   "id": "film-hexed-nl",
   "t": "Hexed (NL)",
   "url": "https://bioscopenleiden.nl/films/hexed-nl/",
@@ -1875,6 +2203,26 @@
       "141291"
      ]
     ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "13:30",
+      "Lido 2",
+      "141452"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "15:30",
+      "Lido 3",
+      "141435"
+     ]
+    ]
    ]
   ],
   "dir": "Jason Hand, Fawn Veerasunthorn",
@@ -1894,6 +2242,80 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Disney animation about a headstrong teenager who turns out to come from a family of witches. Dutch-spoken version."
+ },
+ {
+  "id": "film-how-to-catch-a-butterfly",
+  "t": "How to Catch a Butterfly",
+  "url": "https://bioscopenleiden.nl/films/how-to-catch-a-butterfly/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/How-to-Catch-a-Butterfly_ps_1_jpg_sd-high-scaled-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-16",
+    [
+     [
+      "11:00",
+      "Kijkhuis 1",
+      "141315",
+      "Q&A"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Kiriko Mechanicus",
+  "genre": [
+   "Documentary"
+  ],
+  "lang": [
+   "English"
+  ],
+  "dur": 26,
+  "age": 14,
+  "nl": "Deze korte documentaire won onlangs het Gouden Kalf voor Beste Korte Documentaire tijdens het Nederlands Film Festival 2026 en viel eerder dit jaar ook op verschillende internationale filmfestivals in de prijzen. Op zaterdagochtend 16 januari een speciale vertoning met inleiding van Dr. Aya Ezawa, hoogleraar bij Moderne Japanse Studies. En achteraf een Q&A met filmmaker Kiriko Mechanicus.",
+  "story": "In 2021 vermoordt de 21-jarige Robert Aaron Long acht vrouwen in massagesalons in Atlanta, van wie zes van Aziatische afkomst. Volgens eigen zeggen wil hij daarmee zijn onbeheersbare seksuele verlangens onderdrukken. De Nederlands-Japanse filmmaker Kiriko Mechanicus begint brieven te schrijven aan de jonge moordenaar om te onderzoeken wat zijn gewelddadige daden te maken hebben met haar eigen seksualiteit. Wat onthullen onze raciale fetisjen over onze diepste, verborgen verlangens? Op zaterdagochtend 16 januari een speciale vertoning met inleiding van Dr. Aya Ezawa, hoogleraar bij Moderne Japa",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/How-to-Catch-a-Butterfly_st_1_jpg_sd-high-1080x720.jpg",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
+  "id": "film-i-swear",
+  "t": "I Swear",
+  "url": "https://bioscopenleiden.nl/films/i-swear/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/03/I-Swear_ps_1_jpg_sd-high-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-10",
+    [
+     [
+      "18:30",
+      "Kijkhuis 1",
+      "141304",
+      "De films van 2026"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Kirk Jones",
+  "cast": "Robert Aramayo, Peter Mullan",
+  "genre": [
+   "Drama"
+  ],
+  "lang": [
+   "English"
+  ],
+  "dur": 120,
+  "age": 12,
+  "nl": "Eerlijk, grappig en diepmenselijk.",
+  "story": "Het leven van de slimme, grappige John Davidson ziet er in 1983 veelbelovend uit. De getalenteerde voetbalkeeper droomt van een professionele carrière en ook op school hoort hij bij de besten. Maar dan begint hij opeens ongecontroleerd te vloeken en bewegen. In een tijd waarin Gilles de la Tourette zelfs door artsen nog nauwelijks begrepen werd, raakt hij buitengesloten van de wereld om hem heen: hij wordt gepest op school en de relatie met zijn familie verslechtert. John trekt zich steeds meer terug, gebukt onder angst, schaamte en eenzaamheid. Alles verandert wanneer hij als twintiger Dottie",
+  "stars": 4.0,
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/03/I-Swear_st_1_jpg_sd-high.jpg",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-ice-age-boiling-point-nl",
@@ -1951,16 +2373,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Incendies-re-release-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "21:30",
-      "Kijkhuis 1",
-      "140376"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -2072,21 +2484,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Juf-Braaksel-en-het-Meesterbrein_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "11:45",
-      "Lido 2",
-      "140941"
-     ],
-     [
-      "13:00",
-      "Lido 3",
-      "141277"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
@@ -2170,6 +2567,26 @@
       "141287"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:15",
+      "Lido 2",
+      "141444"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "15:30",
+      "Lido Studio",
+      "141433"
+     ]
+    ]
    ]
   ],
   "dir": "David Cocheret",
@@ -2196,26 +2613,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Jumanji_-Open-World_ps_1_jpg_sd-high_2026-CTMG-ALL-RIGHTS-RESERVED-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "14:15",
-      "Lido 2",
-      "140857"
-     ],
-     [
-      "18:25",
-      "Lido Studio",
-      "140870"
-     ],
-     [
-      "21:30",
-      "Lido Studio",
-      "140863"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -2323,6 +2720,76 @@
       "21:30",
       "Lido Studio",
       "140891"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:15",
+      "Lido Studio",
+      "141432"
+     ],
+     [
+      "14:30",
+      "Lido 2",
+      "141402"
+     ],
+     [
+      "18:25",
+      "Lido Studio",
+      "141426"
+     ],
+     [
+      "21:30",
+      "Lido Studio",
+      "141423"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:15",
+      "Lido Studio",
+      "141439"
+     ],
+     [
+      "16:30",
+      "Lido 2",
+      "141451"
+     ],
+     [
+      "18:25",
+      "Lido Studio",
+      "141427"
+     ],
+     [
+      "21:30",
+      "Lido Studio",
+      "141424"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "16:30",
+      "Lido 2",
+      "141404"
+     ],
+     [
+      "18:25",
+      "Lido Studio",
+      "141428"
+     ],
+     [
+      "21:30",
+      "Lido Studio",
+      "141425"
      ]
     ]
    ]
@@ -2466,16 +2933,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/La-vie-d-une-femme_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "11:30",
-      "Trianon 2",
-      "141050"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
@@ -2522,6 +2979,26 @@
       "11:30",
       "Trianon 2",
       "141170"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "21:30",
+      "Trianon 2",
+      "141342"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "21:30",
+      "Trianon 2",
+      "141343"
      ]
     ]
    ]
@@ -2573,6 +3050,34 @@
   "d": "Two homeless lovers on Paris's oldest bridge. Leos Carax's wild romance in a 4K restoration."
  },
  {
+  "id": "film-lords-of-war",
+  "t": "Lords of War",
+  "url": "https://bioscopenleiden.nl/films/lords-of-war/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Lords-of-War_ps_1_jpg_sd-high-scaled-400x600.jpg",
+  "shows": [],
+  "dir": "Andrew Niccol",
+  "cast": "Nicolas Cage, Bill Skarsgård, Laura Harrier, Sylvia Hoeks",
+  "genre": [
+   "Action",
+   "Thriller",
+   "Crime"
+  ],
+  "lang": [
+   "English"
+  ],
+  "dur": 106,
+  "age": 16,
+  "nl": "Het verhaal uit 2005 over de grootste wapenhandelaar ter wereld krijgt een krijgt een vervolg en een nog verrassendere wending.",
+  "story": "’s Werelds beruchtste wapenhandelaar Yuri Orlov (Nicolas Cage) ontdekt dat hij een zoon heeft: Anton (Bill Skarsgård). Die is vastbesloten zijn vader te overtreffen en richt een eigen huurlingenleger op om deel te nemen aan de Amerikaanse conflicten in het Midden-Oosten. Wat volgt is een meedogenloze rivaliteit tussen vader en zoon. Actiethriller Lords of War bouwt voort op de wereld van Lord of War (2005). De regie is opnieuw in handen van Andrew Niccol en Nicolas Cage keert terug als Yuri Orlov. Andere rollen zijn weggelegd voor Bill Skarsgård, Sylvia Hoeks en Laura Harrier.",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Lords-of-War_st_1_jpg_sd-high-scaled-1080x720.jpg",
+  "from": "2027-01-21",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
   "id": "film-magische-jungle",
   "t": "Magische Jungle",
   "url": "https://bioscopenleiden.nl/films/magische-jungle/",
@@ -2617,16 +3122,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Minotaur_ps_1_jpg_sd-high-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "12:15",
-      "Kijkhuis 2",
-      "141117"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -2697,16 +3192,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Missie-Muizenjacht_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "10:30",
-      "Lido 3",
-      "141281"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
@@ -2765,6 +3250,16 @@
       "141250"
      ]
     ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "13:00",
+      "Lido 3",
+      "141456"
+     ]
+    ]
    ]
   ],
   "dir": "Henrik Martin Dahlsbakken",
@@ -2792,16 +3287,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Mouse_ps_1_jpg_sd-high_Photo-by-Nate-Hurtsellers-and-Luke-Dyra-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "16:20",
-      "Trianon 2",
-      "141060"
-     ]
-    ]
-   ],
    [
     "2026-12-30",
     [
@@ -2880,6 +3365,45 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Greta Gerwig tells how Narnia began: two children find a wood full of pools that lead to other worlds."
+ },
+ {
+  "id": "film-naza",
+  "t": "NAZA",
+  "url": "https://bioscopenleiden.nl/films/naza/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/09/Naza_ps_1_jpg_sd-high-scaled-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-10",
+    [
+     [
+      "19:00",
+      "Kijkhuis 2",
+      "141307",
+      "De films van 2026"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Yuval Abraham, Rachel Szor",
+  "genre": [
+   "Documentary"
+  ],
+  "lang": [
+   "Hebrew"
+  ],
+  "subs": [
+   "Dutch"
+  ],
+  "dur": 80,
+  "age": 12,
+  "nl": "Naza van Yuval Abraham en Rachel Szor, twee van de makers van de Oscarwinnende documentaire No Other Land, is een onthullende film over de systemen achter de grootschalige burgerdoden in Gaza.",
+  "story": "Op de daken van Tel Aviv, ver van het oorlogsgebied, voeren Israëlische militairen ’s nachts geheime gesprekken. Stap voor stap wordt zichtbaar hoe binnen het leger en de inlichtingendiensten wordt bepaald wie een doelwit is, welke technologieën en procedures daarbij worden ingezet en hoeveel burgerslachtoffers een aanval mag kosten. Tientallen tot soms honderden Palestijnse burgers kunnen daarbij als een aanvaardbare prijs voor het uitschakelen van één doelwit worden beschouwd. De film stelt daarmee de pijnlijke vraag: hoe kan het doden van onschuldige burgers binnen een militair apparaat zo ",
+  "stars": 5.0,
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/09/Naza_st_1_jpg_sd-high_The-Guardian-scaled-1080x720.jpg",
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-nico-2",
@@ -3245,6 +3769,46 @@
   "d": "Human rights lawyer Jennifer Robinson shows how defamation law is used against women who speak out. A Movies That Matter screening."
  },
  {
+  "id": "film-sirat",
+  "t": "Sirat",
+  "url": "https://bioscopenleiden.nl/films/sirat/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/01/Sirat_ps_1_jpg_sd-high-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-10",
+    [
+     [
+      "09:45",
+      "Kijkhuis 1",
+      "141306",
+      "De films van 2026"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Oliver Laxe",
+  "cast": "Sergi López, Bruno Núñez Arjona, Stefania Gadda",
+  "genre": [
+   "Drama",
+   "Thriller"
+  ],
+  "lang": [
+   "Spanish",
+   "French",
+   "English"
+  ],
+  "dur": 120,
+  "age": 16,
+  "nl": "Vader, zoon, een vermiste dochter, woestijnzand en de elektronische beats van Kangding Ray vormen de ingrediënten van deze unieke bioscooptrip. Genomineerd voor de Oscar voor Beste Buitenlandse Film en Beste Geluid. Screening with English subtitles on Wednesday, march 11th.",
+  "story": "De Marokkaanse woestijn vormt de imponerende achtergrond van deze gevaarlijke zoektocht, met een aantal memorabele momenten die de Spaanse regisseur Oliver Laxe (Mimosas) definitief op de kaart zetten. Luis (Sergi López) arriveert met zijn zoontje Esteban (Bruno Núñez Arjona) op een illegale rave diep in de woestijn in Zuid-Marokko. Hij is op zoek naar zijn dochter Mar, die maanden geleden verdween tijdens een van deze grenzeloze feesten. Wanhopig op zoek naar een laatste spoor van Mar, volgen ze een groep ravers nog dieper de woestijn in. Dit wordt een fysieke en spirituele trip, begeleid doo",
+  "stars": 5.0,
+  "still": "https://bioscopenleiden.nl/content/uploads/2025/12/sirat-2-e1771339835518.jpeg",
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
   "id": "film-summer-with-monika",
   "t": "Summer with Monika",
   "url": "https://bioscopenleiden.nl/films/summer-with-monika/",
@@ -3365,7 +3929,19 @@
      [
       "09:45",
       "Kijkhuis 2",
-      "141300"
+      "141300",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-10",
+    [
+     [
+      "09:30",
+      "Kijkhuis 2",
+      "141310",
+      "De films van 2026"
      ]
     ]
    ]
@@ -3438,21 +4014,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Debut_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "15:45",
-      "Kijkhuis 2",
-      "141079"
-     ],
-     [
-      "18:30",
-      "Kijkhuis 2",
-      "141072"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -3542,6 +4103,51 @@
       "141156"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "16:00",
+      "Kijkhuis 1",
+      "141378"
+     ],
+     [
+      "21:30",
+      "Kijkhuis 1",
+      "141375"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "15:45",
+      "Kijkhuis 1",
+      "141379"
+     ],
+     [
+      "18:30",
+      "Kijkhuis 1",
+      "141374"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "11:30",
+      "Kijkhuis 1",
+      "141380"
+     ],
+     [
+      "18:30",
+      "Kijkhuis 1",
+      "141376"
+     ]
+    ]
    ]
   ],
   "dir": "Jesse Eisenberg",
@@ -3570,26 +4176,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Hunger-Games_-Sunrise-on-the-Reaping_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "14:00",
-      "Lido 4",
-      "140927"
-     ],
-     [
-      "17:45",
-      "Lido 4",
-      "140920"
-     ],
-     [
-      "21:30",
-      "Lido 4",
-      "140824"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -3694,6 +4280,61 @@
       "140829"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:30",
+      "Lido 4",
+      "141414"
+     ],
+     [
+      "16:15",
+      "Lido 4",
+      "141417"
+     ],
+     [
+      "20:00",
+      "Lido 4",
+      "141420"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:30",
+      "Lido 4",
+      "141415"
+     ],
+     [
+      "16:15",
+      "Lido 4",
+      "141418"
+     ],
+     [
+      "20:00",
+      "Lido 4",
+      "141421"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "16:15",
+      "Lido 4",
+      "141416"
+     ],
+     [
+      "20:00",
+      "Lido 4",
+      "141422"
+     ]
+    ]
    ]
   ],
   "dir": "Francis Lawrence",
@@ -3717,6 +4358,49 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Twenty-four years before Katniss, a young Haymitch is picked for the fiftieth Hunger Games."
+ },
+ {
+  "id": "film-the-invite",
+  "t": "The Invite",
+  "url": "https://bioscopenleiden.nl/films/the-invite/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/04/The-Invite_ps_1_jpg_sd-low-2-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-10",
+    [
+     [
+      "15:45",
+      "Kijkhuis 1",
+      "141309",
+      "De films van 2026"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Olivia Wilde",
+  "cast": "Olivia Wilde, Seth Rogen, Edward Norton, Penelope Cruz",
+  "genre": [
+   "Comedy",
+   "Drama"
+  ],
+  "lang": [
+   "English",
+   "Spanish"
+  ],
+  "subs": [
+   "Dutch"
+  ],
+  "dur": 107,
+  "age": 12,
+  "nl": "The Invite is een hilarisch en aangrijpend portret over seks, relaties en het huwelijk en zet de kijker continu op het verkeerde been.",
+  "story": "Het huwelijk van Angela (Olivia Wilde) en Joe (Seth Rogen) zit al een tijdje in een sleur en staat in het teken van neurotisch gekibbel. Hun excentrieke bovenburen Hawk (Edward Norton) en Pina (Penélope Cruz) blijken vooral ‘s nachts bijzonder actief, tot grote ergernis van Joe. Wanneer Angela hen uitnodigt voor een etentje, ziet Joe dit als dé uitgelezen kans om hen te confronteren. Wat volgt is een avond vol onverwachte wendingen, die geen van hen snel zal vergeten… Filmmaker en actrice Olivia Wilde (Booksmart, Don’t Worry Darling) en scenarioschrijvers Will McCormack en Rashida Jones baseer",
+  "stars": 4.0,
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/04/The-Invite_st_2_jpg_sd-low.jpg",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-the-italian-job",
@@ -3783,6 +4467,49 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Chile, 1992: a nine-year-old girl in her grandparents' mountain hotel sees what the adults around her won't say."
+ },
+ {
+  "id": "film-the-odyssey",
+  "t": "The Odyssey",
+  "url": "https://bioscopenleiden.nl/films/the-odyssey/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2025/12/The-Odyssey_ps_1_jpg_sd-high-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-10",
+    [
+     [
+      "12:00",
+      "Kijkhuis 2",
+      "141308",
+      "De films van 2026"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Christopher Nolan",
+  "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson",
+  "genre": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "lang": [
+   "English"
+  ],
+  "subs": [
+   "Dutch"
+  ],
+  "dur": 173,
+  "age": 16,
+  "nl": "‘The epic to end all epics’. Episch, epischer, epischt: Christopher Nolans versie van het klassieke verhaal van Homerus, met onder andere Tom Holland, Zendaya en Anne Hathaway.",
+  "story": "Christopher Nolans nieuwe film The Odyssey is een avontuurlijk, mythisch epos dat op locaties over de hele wereld is opgenomen met grensverleggende filmtechnologie. Het beroemde werk van Homerus draait vanaf 16 juli 2026 in de bioscoop. Odysseus, de legendarische koning van Ithaca, begint na de Trojaanse Oorlog aan een lange en gevaarlijke reis naar huis. Tijdens zijn tocht krijgt hij te maken met de grillen van goden, mythologische monsters en beproevingen die zowel zijn sluwheid als zijn menselijkheid tot het uiterste op de proef stellen. In The Odyssey schitteren Matt Damon, Tom Holland, An",
+  "stars": 4.0,
+  "still": "https://bioscopenleiden.nl/content/uploads/2025/12/The-Odyssey_st_2_jpg_sd-low_Universal-Studios-All-Rights-Reserved.jpg",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-the-seventh-seal",
@@ -3881,6 +4608,36 @@
       "141211"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "16:45",
+      "Trianon 2",
+      "141350"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "16:45",
+      "Trianon 2",
+      "141351"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "16:45",
+      "Trianon 2",
+      "141352"
+     ]
+    ]
    ]
   ],
   "dir": "Tobias Nölle, Loran Bonnardot",
@@ -3896,7 +4653,7 @@
   ],
   "dur": 90,
   "age": 12,
-  "nl": "Een Parijse arts laat alles achter om op het meest afgelegen bewoonde eiland ter wereld een nieuw leven te beginnen. Maar is Tristan da Cunha echt het utopia dat hij denkt te hebben gevonden?",
+  "nl": "Een Parijse arts laat alles achter om op het meest afgelegen bewoonde eiland ter wereld een nieuw leven te beginnen. Maar is Tristan da Cunha echt het utopia dat hij denkt te hebben gevonden? Op zaterdag 2 januari een speciale voorstelling met inleiding van Sandra Kornet-van Duijvenboden.",
   "story": "Dertig jaar lang bezoekt Loran Bonnardot, een arts uit Parijs, Tristan da Cunha, het meest afgelegen bewoonde eiland ter wereld. Omringd door ruige vulkanische bergen, groene hellingen en de eindeloze Atlantische Oceaan heeft hij er een tweede thuis gevonden. De eilandbewoners zijn zijn gekozen familie geworden en de visser Martin zijn beste vriend. Nu, op zijn vijftigjarige leeftijd, besluit Loran zijn leven in Parijs achter zich te laten en zich definitief op het eiland te vestigen. Maar toetreden tot de kleine gemeenschap van 230 bewoners blijkt niet vanzelfsprekend. Terwijl de eilandraad o",
   "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Tristan-Forever_st_1_jpg_sd-high-scaled-1080x720.jpg",
   "en": 1,
@@ -3961,6 +4718,69 @@
       "Preview"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "15:30",
+      "Kijkhuis 2",
+      "141367",
+      "Preview"
+     ],
+     [
+      "18:30",
+      "Kijkhuis 2",
+      "141364",
+      "Preview"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "15:30",
+      "Kijkhuis 2",
+      "141368",
+      "Preview"
+     ],
+     [
+      "18:30",
+      "Kijkhuis 2",
+      "141365",
+      "Preview"
+     ],
+     [
+      "21:15",
+      "Kijkhuis 1",
+      "141362",
+      "Preview"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "11:30",
+      "Kijkhuis 2",
+      "141369",
+      "Preview"
+     ],
+     [
+      "18:30",
+      "Kijkhuis 2",
+      "141366",
+      "Preview"
+     ],
+     [
+      "21:15",
+      "Kijkhuis 1",
+      "141363",
+      "Preview"
+     ]
+    ]
    ]
   ],
   "dir": "Robert Eggers",
@@ -3992,32 +4812,19 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/09/Wild-Horse-Nine_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-28",
-    [
-     [
-      "15:30",
-      "Lido Studio",
-      "140934"
-     ],
-     [
-      "21:30",
-      "Lido 3",
-      "140913"
-     ]
-    ]
-   ],
-   [
     "2026-12-29",
     [
      [
       "15:30",
       "Lido Studio",
-      "140935"
+      "140935",
+      "De films van 2026"
      ],
      [
       "21:30",
       "Lido 3",
-      "140914"
+      "140914",
+      "De films van 2026"
      ]
     ]
    ],
@@ -4027,12 +4834,14 @@
      [
       "15:30",
       "Lido Studio",
-      "140936"
+      "140936",
+      "De films van 2026"
      ],
      [
       "21:30",
       "Lido 3",
-      "140915"
+      "140915",
+      "De films van 2026"
      ]
     ]
    ],
@@ -4042,7 +4851,8 @@
      [
       "15:15",
       "Lido Studio",
-      "141261"
+      "141261",
+      "De films van 2026"
      ]
     ]
    ],
@@ -4052,12 +4862,14 @@
      [
       "15:30",
       "Lido Studio",
-      "141262"
+      "141262",
+      "De films van 2026"
      ],
      [
       "21:30",
       "Lido 3",
-      "141251"
+      "141251",
+      "De films van 2026"
      ]
     ]
    ],
@@ -4067,12 +4879,14 @@
      [
       "15:30",
       "Lido Studio",
-      "141263"
+      "141263",
+      "De films van 2026"
      ],
      [
       "21:30",
       "Lido 3",
-      "141252"
+      "141252",
+      "De films van 2026"
      ]
     ]
    ],
@@ -4082,12 +4896,88 @@
      [
       "15:30",
       "Lido Studio",
-      "141264"
+      "141264",
+      "De films van 2026"
      ],
      [
       "21:30",
       "Lido 3",
-      "141253"
+      "141253",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "12:15",
+      "Lido 3",
+      "141441",
+      "De films van 2026"
+     ],
+     [
+      "15:30",
+      "Lido Studio",
+      "141429",
+      "De films van 2026"
+     ],
+     [
+      "21:30",
+      "Lido 3",
+      "141405",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "12:15",
+      "Lido 3",
+      "141440",
+      "De films van 2026"
+     ],
+     [
+      "15:30",
+      "Lido Studio",
+      "141430",
+      "De films van 2026"
+     ],
+     [
+      "21:30",
+      "Lido 3",
+      "141406",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "12:30",
+      "Lido Studio",
+      "141431",
+      "De films van 2026"
+     ],
+     [
+      "21:30",
+      "Lido 3",
+      "141407",
+      "De films van 2026"
+     ]
+    ]
+   ],
+   [
+    "2027-01-10",
+    [
+     [
+      "12:45",
+      "Kijkhuis 1",
+      "141302",
+      "De films van 2026"
      ]
     ]
    ]
@@ -4214,6 +5104,17 @@
       "Last chance"
      ]
     ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "21:30",
+      "Trianon 3",
+      "141436",
+      "Last chance"
+     ]
+    ]
    ]
   ],
   "dir": "Travis Knight",
@@ -4247,16 +5148,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/You-Can-See-Everything_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-28",
-    [
-     [
-      "11:30",
-      "Lido Studio",
-      "141237"
-     ]
-    ]
-   ],
    [
     "2026-12-29",
     [
@@ -4304,6 +5195,46 @@
       "09:00",
       "Trianon 1",
       "141243"
+     ]
+    ]
+   ],
+   [
+    "2027-01-04",
+    [
+     [
+      "16:00",
+      "Trianon 1",
+      "141333"
+     ]
+    ]
+   ],
+   [
+    "2027-01-05",
+    [
+     [
+      "16:00",
+      "Trianon 1",
+      "141334"
+     ],
+     [
+      "20:00",
+      "Lido 2",
+      "141450"
+     ]
+    ]
+   ],
+   [
+    "2027-01-06",
+    [
+     [
+      "14:30",
+      "Kijkhuis 2",
+      "141361"
+     ],
+     [
+      "20:00",
+      "Lido 2",
+      "141449"
      ]
     ]
    ]
