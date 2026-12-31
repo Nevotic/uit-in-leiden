@@ -45,21 +45,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/A-Talent-For-Murder_ps_1_jpg_sd-high_Larry-Horricks-Copyright-Switzerland-The-Film-Limited-and-Lucky-Red-srl-2026-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "16:00",
-      "Trianon 3",
-      "141031"
-     ],
-     [
-      "18:45",
-      "Trianon 3",
-      "140996"
-     ]
-    ]
-   ],
-   [
     "2026-12-31",
     [
      [
@@ -176,6 +161,7 @@
   "age": 16,
   "nl": "Deze smeuïge kammerspiel-thriller is de eerste speelfilm van Nederlandse fotograaf en regisseur Anton Corbijn (Control, The American, A Most Wanted Man) in meer dan tien jaar.",
   "story": "Een jonge literaire agent reist naar Zwitserland om wereldberoemde The Talented Mr Ripley-schrijver Patricia Highsmith (Helen Mirren) over te halen om nog boek in de Ripley-thrillerreeks te schrijven. Zijn pogingen nemen echter al snel een onheilspellende wending, als blijkt dat de eigenzinnige schrijver haar eigen psychologische schaakspel speelt. De film is gebaseerd op het toneelstuk ‘Switzerland’ uit 2014 en de hoofdrollen worden vervuld door Helen Mirren, Alden Ehrenreich, Olivia Cooke en Juliet Stevenson. De film gaat in wereldpremière tijdens het Toronto International Film Festival.",
+  "stars": 4.0,
   "still": "https://bioscopenleiden.nl/content/uploads/2026/11/A-Talent-For-Murder_st_5_jpg_sd-high_Larry-Horricks-Copyright-Switzerland-The-Film-Limited-and-Lucky-Red-srl-2026-All-Rights-Reserved-scaled-1080x720.jpg",
   "en": 1,
   "cat": "Film",
@@ -189,17 +175,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Angry-Birds-Movie-3_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "11:15",
-      "Lido 4",
-      "140956",
-      "Dutch dubbed"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -307,38 +282,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Avengers_-Doomsday_ps_1_jpg_sd-high_2026-CTMG-All-Rights-Reserved-2026-MARVEL-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "12:00",
-      "Lido 1",
-      "140798"
-     ],
-     [
-      "16:00",
-      "Lido 1",
-      "140795",
-      "3D"
-     ],
-     [
-      "17:45",
-      "Lido 2",
-      "140844"
-     ],
-     [
-      "20:00",
-      "Lido 1",
-      "140792"
-     ],
-     [
-      "21:30",
-      "Lido 2",
-      "140847",
-      "3D"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -549,16 +492,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Behemoth-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "21:30",
-      "Trianon 3",
-      "141057"
-     ]
-    ]
-   ],
-   [
     "2027-01-01",
     [
      [
@@ -653,22 +586,40 @@
   "d": "One day, four prize-winning documentaries from the IDFA festival, with a lunch break in between."
  },
  {
+  "id": "film-bunker",
+  "t": "Bunker",
+  "url": "https://bioscopenleiden.nl/films/bunker/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Bunker_ps_1_jpg_sd-high_2026-Blue-Morning-Pictures-Mod-Producciones-Pathe-Films-scaled-400x600.jpg",
+  "shows": [],
+  "dir": "Florian Zeller",
+  "cast": "Javier Bardem, Penélope Cruz, Stephen Graham, Patrick Schwarzenegger",
+  "genre": [
+   "Drama",
+   "Psychological"
+  ],
+  "lang": [
+   "English",
+   "Spanish"
+  ],
+  "dur": 118,
+  "age": 12,
+  "nl": "Bunker is een hedendaags, meeslepend psychologisch drama geschreven en geregisseerd door Oscarwinnaar Florian Zeller (The Father, The Son) met het acteurskoppel Javier Bardem en Penélope Cruz in de hoofdrollen",
+  "story": "Na zeventien jaar huwelijk komt de relatie tussen een architect (Javier Bardem) en zijn vrouw (Penélope Cruz) op losse schroeven te staan wanneer hij een controversiële opdracht aanneemt: het ontwerpen van een luxueuze overlevingsbunker voor een steenrijke techmiljardair (Paul Dano). Terwijl de angsten en onzekerheden van een wereld in crisis steeds dieper in hun veilige bubbel doordringen, worden hun relatie, waarden en toekomstvisie op de proef gesteld. De film is geselecteerd voor zowel het Filmfestival van Venetië, als het Filmfestival van Toronto. In Venetië dingt de film in de hoofdcompe",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Bunker_st_2_jpg_sd-high_2026-Blue-Morning-Pictures-Mod-Producciones-Pathe-Films-scaled-1080x720.jpg",
+  "from": "2027-02-25",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
   "id": "film-camembert",
   "t": "Camembert",
   "url": "https://bioscopenleiden.nl/films/camembert/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Camembert-Family-Quiz-_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "12:00",
-      "Kijkhuis 1",
-      "141099"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -786,17 +737,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/10/Club-Kid_ps_1_jpg_sd-high-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "21:15",
-      "Kijkhuis 2",
-      "141131",
-      "De films van 2026"
-     ]
-    ]
-   ],
    [
     "2027-01-02",
     [
@@ -945,26 +885,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Dikkie-Dik-3_-Dikkie-Dik-krijgt-bezoek_ps_1_jpg_sd-low-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "10:45",
-      "Trianon 1",
-      "141319"
-     ],
-     [
-      "12:00",
-      "Trianon 3",
-      "141043"
-     ],
-     [
-      "14:00",
-      "Trianon 3",
-      "141038"
-     ]
-    ]
-   ],
-   [
     "2026-12-31",
     [
      [
@@ -1096,26 +1016,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/08/Dune_-Part-Three_ps_1_jpg_sd-high_Photo-Courtesy-Warner-Bros-Pictures-scaled-400x600.jpeg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "12:50",
-      "Trianon 1",
-      "140773"
-     ],
-     [
-      "16:30",
-      "Trianon 1",
-      "140767"
-     ],
-     [
-      "20:30",
-      "Trianon 1",
-      "140761"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -1283,21 +1183,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Ebenezer_-A-Christmas-Carol_ps_1_jpg_sd-high_2026-Paramount-Pictures-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "15:30",
-      "Lido 3",
-      "140841"
-     ],
-     [
-      "18:30",
-      "Lido 3",
-      "140835"
-     ]
-    ]
-   ],
-   [
     "2026-12-31",
     [
      [
@@ -1454,17 +1339,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Everybody-Digs-Bill-Evans_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "21:30",
-      "Trianon 2",
-      "141004",
-      "Preview"
-     ]
-    ]
-   ],
-   [
     "2026-12-31",
     [
      [
@@ -1536,6 +1410,7 @@
   "age": 12,
   "nl": "In juni 1961 speelt jazzpianist Bill Evans in New York met zijn perfecte muzikale trio, maar na de tragische dood van zijn bassist twijfelt hij of hij muziek kan blijven maken.",
   "story": "In de zomer van 1961 staat jazzpianist Bill Evans op het hoogtepunt van zijn carrière. Een reeks optredens mondt uit in de live-opnames van maar liefst twee legendarische jazzplaten, ook nog eens vastgelegd op één dag: Sunday at the Village Vanguard en Waltz for Debby. Kort daarna verliest hij zijn bassist en muzikale zielsverwant bij een tragisch ongeluk. Verlamd door verdriet stopt Evans met pianospelen, voor het eerst sinds zijn kindertijd. Everybody Digs Bill Evans toont het innerlijke leven en de persoonlijke worstelingen van een invloedrijk maar getroebleerd muzikaal genie die leert dat ",
+  "stars": 4.0,
   "still": "https://bioscopenleiden.nl/content/uploads/2026/11/Everybody-Digs-Bill-Evans_st_8_jpg_sd-high_Shane-O-Connor-2026-Cowtown-Pictures-Hot-Property-scaled-1080x720.jpg",
   "en": 1,
   "cat": "Film",
@@ -1621,23 +1496,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fatherland_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "14:00",
-      "Trianon 2",
-      "141014",
-      "De films van 2026"
-     ],
-     [
-      "19:15",
-      "Trianon 2",
-      "140986",
-      "De films van 2026"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -1791,21 +1649,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Fjord_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "14:30",
-      "Kijkhuis 1",
-      "141094"
-     ],
-     [
-      "18:00",
-      "Kijkhuis 1",
-      "141114"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -1965,9 +1808,12 @@
   "lang": [
    "English"
   ],
+  "subs": [
+   "Dutch"
+  ],
   "dur": 126,
   "age": 12,
-  "nl": "Paul Mescal als Shakespeare in een van de meest geanticipeerde films van 2026: HAMNET (Chloé Zhao, Nomadland). Winnaar Golden Globe voor Beste Film en Beste Actrice. Genomineerd voor acht Oscars, waaronder Beste Film en Beste Actrice (Jessie Buckley).",
+  "nl": "Paul Mescal is Shakespeare in Hamnet, van regisseur Chloé Zhao (Nomadland).",
   "story": "Hamnet vertelt het krachtige liefdesverhaal dat de inspiratie vormde voor Shakespeare’s tijdloze meesterwerk, Hamlet. Naar de desastreus mooie roman van Maggie O’Farrell uit 2020, waarin zij zich voorstelt hoe een van Shakespeare’s meest tijdloze werken ontstond, onder andere geïnspireerd op de tragische dood van zijn zoontje. Van Academy Award®-winnaar en schrijver/regisseur Chloé Zhao (Nomadland, The Eternals). Met o.a. Jessie Buckley (Wicked Little Letters, The Lost Daughter) en Paul Mescal (Gladiator II, Aftersun).",
   "still": "https://bioscopenleiden.nl/content/uploads/2025/10/Hamnet_st_2_jpg_sd-high_2025-Focus-Features-LLC-All-Rights-Reserved-e1769186217990.jpg",
   "en": 1,
@@ -1982,16 +1828,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Disney-s-Hexed-NL-_ps_1_jpg_sd-high_2026-Disney-Enterprises-Inc-All-Rights-Reserved-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "12:40",
-      "Lido Studio",
-      "141280"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -2101,7 +1937,7 @@
   "age": 14,
   "nl": "Deze korte documentaire won onlangs het Gouden Kalf voor Beste Korte Documentaire tijdens het Nederlands Film Festival 2026 en viel eerder dit jaar ook op verschillende internationale filmfestivals in de prijzen. Op zaterdagochtend 16 januari een speciale vertoning met inleiding van Dr. Aya Ezawa, hoogleraar bij Moderne Japanse Studies. En achteraf een Q&A met filmmaker Kiriko Mechanicus.",
   "story": "In 2021 vermoordt de 21-jarige Robert Aaron Long acht vrouwen in massagesalons in Atlanta, van wie zes van Aziatische afkomst. Volgens eigen zeggen wil hij daarmee zijn onbeheersbare seksuele verlangens onderdrukken. De Nederlands-Japanse filmmaker Kiriko Mechanicus begint brieven te schrijven aan de jonge moordenaar om te onderzoeken wat zijn gewelddadige daden te maken hebben met haar eigen seksualiteit. Wat onthullen onze raciale fetisjen over onze diepste, verborgen verlangens? Op zaterdagochtend 16 januari een speciale vertoning met inleiding van Dr. Aya Ezawa, hoogleraar bij Moderne Japa",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/How-to-Catch-a-Butterfly_st_1_jpg_sd-high-1080x720.jpg",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/How-to-Catch-a-Butterfly_st_2_jpg_sd-high-1080x720.jpg",
   "en": 1,
   "cat": "Film",
   "where": "Bioscopen Leiden",
@@ -2150,6 +1986,7 @@
   "t": "Ice Age: Boiling Point (NL)",
   "url": "https://bioscopenleiden.nl/films/ice-age-boiling-point-nl/",
   "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Ice-Age_-Boiling-Point-NL-_ps_1_jpg_sd-low_2026-Disney-Enterprises-Inc-All-Rights-Reserved-400x600.jpg",
   "shows": [],
   "dir": "John C. Donkin",
   "genre": [
@@ -2174,6 +2011,7 @@
   "t": "Ice Age: Boiling Point (OV)",
   "url": "https://bioscopenleiden.nl/films/ice-age-boiling-point-ov/",
   "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Ice-Age_-Boiling-Point-OV-_ps_1_jpg_sd-low_2026-Disney-Enterprises-Inc-All-Rights-Reserved-400x600.jpg",
   "shows": [],
   "dir": "John C. Donkin",
   "cast": "Ray Romano, John Leguizamo, Denis Leary, Simon Pegg",
@@ -2266,27 +2104,38 @@
   "d": "Not a film but live comedy: Jeroen Hendrikse, known from his Instagram sketches, on stage in Trianon. In Dutch."
  },
  {
+  "id": "film-josephine",
+  "t": "Josephine",
+  "url": "https://bioscopenleiden.nl/films/josephine/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Josephine_ps_1_jpg_sd-high-scaled-400x600.jpg",
+  "shows": [],
+  "dir": "Beth de Araújo",
+  "cast": "Mason Reeves, Channing Tatum, Gemma Chan, Philip Ettinger",
+  "genre": [
+   "Drama"
+  ],
+  "lang": [
+   "English"
+  ],
+  "dur": 119,
+  "age": 16,
+  "nl": "In de Sundance-favoriet Josephine vertolken Channing Tatum en Mason Reeves ijzersterke rollen. Een aangrijpend drama over het verlies van vertrouwen en de moeizame weg naar herstel na een traumatische gebeurtenis.",
+  "story": "Wanneer de 8-jarige Josephine getuige is van een misdrijf in Golden Gate Park in San Francisco, verliest ze op slag haar kinderlijke onschuld. Haar gedrag verandert ingrijpend. In een poging de controle over haar eigen veiligheid terug te krijgen, zoekt ze naar manieren om grip te krijgen op haar angsten. De volwassenen om haar heen staan machteloos en weten niet hoe ze haar kunnen helpen.",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Josephine_st_3_jpg_sd-high-scaled-1080x720.jpg",
+  "from": "2027-02-18",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
   "id": "film-juf-braaksel-en-het-meesterbrein",
   "t": "Juf Braaksel en het Meesterbrein",
   "url": "https://bioscopenleiden.nl/films/juf-braaksel-en-het-meesterbrein/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Juf-Braaksel-en-het-Meesterbrein_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "11:45",
-      "Lido 2",
-      "140943"
-     ],
-     [
-      "13:00",
-      "Lido 3",
-      "141279"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -2387,26 +2236,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Jumanji_-Open-World_ps_1_jpg_sd-high_2026-CTMG-ALL-RIGHTS-RESERVED-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "14:15",
-      "Lido 2",
-      "140859"
-     ],
-     [
-      "18:25",
-      "Lido Studio",
-      "140871"
-     ],
-     [
-      "21:30",
-      "Lido Studio",
-      "140865"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -2629,53 +2458,12 @@
   "d": "Three Spanish men in three different eras, linked by desire and forbidden love. Audience award at the Leiden film festival and Spain's Oscar entry."
  },
  {
-  "id": "film-la-la-land",
-  "t": "La La Land",
-  "url": "https://bioscopenleiden.nl/films/la-la-land/",
-  "src": "Bioscopen Leiden",
-  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/La-La-Land-10th-Anniversary-_ps_1_jpg_sd-high-scaled-400x600.jpg",
-  "shows": [],
-  "dir": "Damien Chazelle",
-  "cast": "Emma Stone, Ryan Gosling, J.K. Simmons, Finn Wittrock",
-  "genre": [
-   "Musical",
-   "Comedy",
-   "Drama"
-  ],
-  "lang": [
-   "English"
-  ],
-  "subs": [
-   "Dutch"
-  ],
-  "dur": 126,
-  "nl": "Hoe kun je beter het filmjaar 2026 eindigen dan met deze muzikale klassieker? Vanaf 22 december brengen Ryan Gosling en Emma Stone nog één keer een ode aan alle ”fools who dream”.",
-  "story": "Een geërgerde toeter in de file op de snelweg van Los Angeles… daarmee begint de eerste ontmoeting van de eigenwijze jazzpianist Sebastian (Ryan Gosling) en aspirant-actrice Mia (Emma Stone). Allebei jagen ze een droom na: Sebastian wil de liefde voor de traditionele jazz weer aanwakkeren bij de mensen en Mia hoopt op één auditie waarbij ze eens niet voortijdig afgekapt wordt. Wat met ergernis begon, groeit uit tot een romance waardoor ze eindelijk die sprongen wagen die ze alleen nooit hadden gedurfd. Maar naarmate hun dromen dichterbij komen, ontdekken Mia en Sebastian dat liefde en ambitie ",
-  "still": "https://bioscopenleiden.nl/content/uploads/2022/12/MV5BZjhlMjQ3ODUtYzdiYy00YTZjLTk1NjYtMTcwYjc0NTIwYjI3XkEyXkFqcGdeQXVyNDg2MjUxNjM@._V1_.jpg",
-  "from": "2026-12-30",
-  "en": 1,
-  "special": 1,
-  "cat": "Film",
-  "where": "Bioscopen Leiden",
-  "d": "A jazz pianist and an aspiring actress fall for each other in Los Angeles. The musical is back for its tenth anniversary."
- },
- {
   "id": "film-la-vie-dune-femme",
   "t": "La vie d’une femme",
   "url": "https://bioscopenleiden.nl/films/la-vie-dune-femme/",
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/La-vie-d-une-femme_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "11:30",
-      "Trianon 2",
-      "141051"
-     ]
-    ]
-   ],
    [
     "2027-01-01",
     [
@@ -2794,7 +2582,7 @@
   "age": 16,
   "nl": "Het verhaal uit 2005 over de grootste wapenhandelaar ter wereld krijgt een krijgt een vervolg en een nog verrassendere wending.",
   "story": "’s Werelds beruchtste wapenhandelaar Yuri Orlov (Nicolas Cage) ontdekt dat hij een zoon heeft: Anton (Bill Skarsgård). Die is vastbesloten zijn vader te overtreffen en richt een eigen huurlingenleger op om deel te nemen aan de Amerikaanse conflicten in het Midden-Oosten. Wat volgt is een meedogenloze rivaliteit tussen vader en zoon. Actiethriller Lords of War bouwt voort op de wereld van Lord of War (2005). De regie is opnieuw in handen van Andrew Niccol en Nicolas Cage keert terug als Yuri Orlov. Andere rollen zijn weggelegd voor Bill Skarsgård, Sylvia Hoeks en Laura Harrier.",
-  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Lords-of-War_st_1_jpg_sd-high-scaled-1080x720.jpg",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Lords-of-War_st_2_jpg_sd-high-scaled-1080x720.jpg",
   "from": "2027-01-21",
   "en": 1,
   "cat": "Film",
@@ -2867,16 +2655,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Missie-Muizenjacht_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "10:30",
-      "Lido 3",
-      "141283"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -2953,16 +2731,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/Mouse_ps_1_jpg_sd-high_Photo-by-Nate-Hurtsellers-and-Luke-Dyra-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "16:20",
-      "Trianon 2",
-      "141061"
-     ]
-    ]
-   ],
    [
     "2027-01-01",
     [
@@ -3215,16 +2983,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Racing-Johnny_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "10:15",
-      "Lido Studio",
-      "141144"
-     ]
-    ]
-   ],
-   [
     "2027-01-02",
     [
      [
@@ -3300,6 +3058,32 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Pegah Ahangarani tells the story of her life and of Iran with the photos, videos and tapes she took along when she fled."
+ },
+ {
+  "id": "film-river",
+  "t": "River",
+  "url": "https://bioscopenleiden.nl/films/river/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/River_ps_1_jpg_sd-high_Universal-Studios-All-Rights-Reserved-scaled-400x600.jpg",
+  "shows": [],
+  "dir": "Joshua Giuliano",
+  "cast": "Jane Levy, Jessica Rothe, Max Mattern, Dane DiLiegro",
+  "genre": [
+   "Horror"
+  ],
+  "lang": [
+   "English"
+  ],
+  "dur": 93,
+  "age": 18,
+  "nl": "De avond is gevallen. De boot heeft het begeven. Er is geen mobiel bereik. En op de oever staat iemand roerloos toe te kijken.",
+  "story": "De producenten van Backrooms en Obsession komen met een bloedstollende, nieuwe visie op het slasher-genre: het zinderende speelfilmdebuut van scenarist en regisseur Joshua Giuliano. In River zien we Jane Levy (Don’t Breathe, Evil Dead), Jessica Rothe (Happy Death Day-films, Pulse) en Max Mattern (Cape Fear, Devil in Disguise: John Wayne Gacy) als van elkaar vervreemde broer en zussen die na de dood van hun vader zijn teruggereisd naar hun geboortedorp op het platteland. Ze willen de as van hun vader uitstrooien op zijn favoriete plek op een afgelegen rivier, maar dat blijkt een levensbedreigen",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/River_st_1_jpg_sd-high_Universal-Studios-All-Rights-Reserved-scaled-1080x720.jpg",
+  "from": "2027-01-21",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-rose-2",
@@ -3464,12 +3248,41 @@
    "French",
    "English"
   ],
+  "subs": [
+   "Dutch"
+  ],
   "dur": 120,
   "age": 16,
-  "nl": "Vader, zoon, een vermiste dochter, woestijnzand en de elektronische beats van Kangding Ray vormen de ingrediënten van deze unieke bioscooptrip. Genomineerd voor de Oscar voor Beste Buitenlandse Film en Beste Geluid.",
+  "nl": "Vader, zoon, een vermiste dochter, woestijnzand en de elektronische beats van Kangding Ray vormen de ingrediënten van deze unieke bioscooptrip.",
   "story": "De Marokkaanse woestijn vormt de imponerende achtergrond van deze gevaarlijke zoektocht, met een aantal memorabele momenten die de Spaanse regisseur Oliver Laxe (Mimosas) definitief op de kaart zetten. Luis (Sergi López) arriveert met zijn zoontje Esteban (Bruno Núñez Arjona) op een illegale rave diep in de woestijn in Zuid-Marokko. Hij is op zoek naar zijn dochter Mar, die maanden geleden verdween tijdens een van deze grenzeloze feesten. Wanhopig op zoek naar een laatste spoor van Mar, volgen ze een groep ravers nog dieper de woestijn in. Dit wordt een fysieke en spirituele trip, begeleid doo",
   "stars": 5.0,
   "still": "https://bioscopenleiden.nl/content/uploads/2025/12/sirat-2-e1771339835518.jpeg",
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
+ },
+ {
+  "id": "film-sonic-the-hedgehog-4-ov",
+  "t": "Sonic the Hedgehog 4 (OV)",
+  "url": "https://bioscopenleiden.nl/films/sonic-the-hedgehog-4-ov/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Sonic-the-Hedgehog-4-OV-_ps_1_jpg_sd-low_2027-Par-Pics-SEGA-400x600.jpg",
+  "shows": [],
+  "dir": "Jeff Fowler",
+  "cast": "Ben Kingsley, Jim Carrey, Kristen Bell, Keanu Reeves",
+  "genre": [
+   "Live action",
+   "Adventure",
+   "Comedy"
+  ],
+  "lang": [
+   "English"
+  ],
+  "nl": "Samen met zijn vrienden en Shadow (Keanu Reeves) begint Sonic aan een razendsnel avontuur door de tijd om Robotnik en zijn schijnbaar onverslaanbare nieuwe creatie,Metal Sonic, tegen te houden.",
+  "story": "Sonic (Ben Schwartz) is terug voor zijn grootste avontuur ooit! Net wanneer het leven in Green Hills weer zijn normale gang lijkt te gaan, verschijnt de mysterieuze egel Amy (Kristen Bell), gewapend met een enorme hamer. Ze komt met een waarschuwing, Sonics aartsvijand Dr. Robotnik (Jim Carrey) leeft nog en is van plan de geschiedenis te herschrijven om zo de wereld te veroveren.",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Sonic-the-Hedgehog-4-OV-_st_4_jpg_sd-low_2027-Par-Pics-SEGA-1080x720.jpg",
+  "from": "2027-03-18",
+  "en": 1,
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": null
@@ -3543,6 +3356,45 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "Two teenagers run away for a summer on a remote beach. The early Bergman that made him famous abroad."
+ },
+ {
+  "id": "film-tender-loving-care",
+  "t": "Tender Loving Care",
+  "url": "https://bioscopenleiden.nl/films/tender-loving-care/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/Tender-Loving-Care_ps_1_jpg_sd-high_Thin-Man-Films-Ltd-and-Bleecker-Street-scaled-400x600.jpg",
+  "shows": [
+   [
+    "2027-01-14",
+    [
+     [
+      "18:40",
+      "Trianon 3",
+      "141457",
+      "IFFR Preview Tour"
+     ]
+    ]
+   ]
+  ],
+  "dir": "Mike Leigh",
+  "cast": "Marion Bailey, Kate O'Flynn",
+  "genre": [
+   "Drama"
+  ],
+  "lang": [
+   "English"
+  ],
+  "subs": [
+   "Dutch"
+  ],
+  "dur": 107,
+  "nl": "Dit bitterzoete portret van regisseur Mike Leigh volgt vier individuen en de manier waarop de zorg voor elkaar hen op vrolijke en liefdevolle wijze verbindt. Op 14 januari te zien als onderdeel van de International Film Festival Rotterdam (IFFR) Preview Tour, als opwarmer voor de start van het IFFR op 28 januari!",
+  "story": "Na de breuk met haar nietsnut van een vriend trekt jeugdbeschermer Amy in bij haar beste vriendin Rosie, een maatschappelijk werker in West-Londen. Zowel tijdens de bezoekjes aan haar liefdevolle ouders, Birdie en Geoff, als in het dagelijks leven, lijkt het bestaan van Amy in balans: overdag worstelt ze, net als Rosie, met emotioneel belastende zaken; ’s avonds gaan ze samen aan de witte wijn en voeren ze zelfrelativerende gesprekken. Maar het viertal worstelt met ouder worden en een steeds verder uitgekleed zorgstelsel. De zorg voor elkaar wordt steeds moeilijker én steeds belangrijker.",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/Tender-Loving-Care_st_8_jpg_sd-high_Thin-Man-Films-Ltd-and-Bleecker-Street-scaled-1080x720.jpg",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-the-chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe",
@@ -3681,21 +3533,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Debut_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "15:45",
-      "Kijkhuis 2",
-      "141081"
-     ],
-     [
-      "18:30",
-      "Kijkhuis 2",
-      "141074"
-     ]
-    ]
-   ],
-   [
     "2026-12-31",
     [
      [
@@ -3827,26 +3664,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/The-Hunger-Games_-Sunrise-on-the-Reaping_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "14:00",
-      "Lido 4",
-      "140929"
-     ],
-     [
-      "17:45",
-      "Lido 4",
-      "140922"
-     ],
-     [
-      "21:30",
-      "Lido 4",
-      "140826"
-     ]
-    ]
-   ],
    [
     "2026-12-31",
     [
@@ -4073,6 +3890,32 @@
   "cat": "Film",
   "where": "Bioscopen Leiden",
   "d": "The heist classic with the Mini Coopers, back for one screening in memory of Michael Caine."
+ },
+ {
+  "id": "film-the-legend-of-zelda",
+  "t": "The Legend of Zelda",
+  "url": "https://bioscopenleiden.nl/films/the-legend-of-zelda/",
+  "src": "Bioscopen Leiden",
+  "img": "https://bioscopenleiden.nl/content/uploads/2026/12/The-Legend-of-Zelda_ps_1_jpg_sd-high_2026-Nintendo-Studios-LLC-All-Rights-Reserved-scaled-400x600.jpg",
+  "shows": [],
+  "dir": "Wes Ball",
+  "cast": "Bo Bragason, Benjamin Evan Ainsworth, Uli Latukefu, Dichen Lachman",
+  "genre": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "lang": [
+   "English"
+  ],
+  "nl": "Voor het eerst zijn Link, Zelda en de wereld uit de games op het witte doek te zien.",
+  "story": "Columbia Pictures en Nintendo presenteren The Legend of Zelda, een spectaculair filmavontuur dat gebaseerd is op de gameserie van Nintendo, waarvan in 1986 het eerste deel verscheen en er wereldwijd inmiddels ruim 163 miljoen exemplaren zijn verkocht.",
+  "still": "https://bioscopenleiden.nl/content/uploads/2026/12/The-Legend-of-Zelda_st_2_jpg_sd-high_2026-Nintendo-Studios-LLC-All-Rights-Reserved-scaled-1080x720.jpg",
+  "from": "2027-04-29",
+  "en": 1,
+  "cat": "Film",
+  "where": "Bioscopen Leiden",
+  "d": null
  },
  {
   "id": "film-the-meltdown",
@@ -4443,23 +4286,6 @@
   "img": "https://bioscopenleiden.nl/content/uploads/2026/09/Wild-Horse-Nine_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
    [
-    "2026-12-30",
-    [
-     [
-      "15:30",
-      "Lido Studio",
-      "140936",
-      "De films van 2026"
-     ],
-     [
-      "21:30",
-      "Lido 3",
-      "140915",
-      "De films van 2026"
-     ]
-    ]
-   ],
-   [
     "2026-12-31",
     [
      [
@@ -4751,26 +4577,6 @@
   "src": "Bioscopen Leiden",
   "img": "https://bioscopenleiden.nl/content/uploads/2026/11/You-Can-See-Everything_ps_1_jpg_sd-high-scaled-400x600.jpg",
   "shows": [
-   [
-    "2026-12-30",
-    [
-     [
-      "11:50",
-      "Kijkhuis 2",
-      "141239"
-     ]
-    ]
-   ],
-   [
-    "2027-01-01",
-    [
-     [
-      "17:30",
-      "Lido 4",
-      "141240"
-     ]
-    ]
-   ],
    [
     "2027-01-02",
     [
